@@ -1,7 +1,7 @@
 [
   {
-    "date": "2026-11-28",
-    "daily_brief": "2026-11-28: 2 unique articles were analyzed. Top theme: policy. There was not enough coverage for a reliable daily sentiment read.",
+    "date": "2026-11-29",
+    "daily_brief": "2026-11-29: 1 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
     "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
     "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
     "market_checks": [],
@@ -54,13 +54,13 @@
     ],
     "news_sentiment": {
       "label": "insufficient_data",
-      "score": 0.0,
-      "display_score": 0.0,
-      "unique_documents": 2,
+      "score": -1.0,
+      "display_score": -1.0,
+      "unique_documents": 1,
       "positive_pct": 0.0,
-      "neutral_pct": 100.0,
-      "negative_pct": 0.0,
-      "average_confidence": 0.849
+      "neutral_pct": 0.0,
+      "negative_pct": 100.0,
+      "average_confidence": 0.684
     },
     "market_regime": {
       "label": "risk_on",
@@ -85,150 +85,60 @@
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-11-28T03-17-01+00-00-3",
-        "title": "Brazil central bank to offer $2 billion in dollar auctions Monday",
+        "doc_id": "www.investing.com-2026-11-29T02-01-27+00-00-10",
+        "title": "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/brazil-central-bank-to-offer-2-billion-in-dollar-auctions-monday-93CH-5053913",
+        "url": "https://www.investing.com/news/economy-news/iran-war-intensifies-maritime-risks-as-opec-prepares-for-oil-supply-talks-5054196",
         "confidence": "medium",
-        "sentiment_label": "neutral",
-        "sentiment_confidence": 0.8179991841316223,
-        "summary_label": "neutral-financial-sentiment",
-        "macro_score": 6,
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.6844516396522522,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 7,
         "macro_buckets": [
-          "policy",
-          "fx"
+          "energy"
         ],
         "themes": [
-          "policy",
-          "liquidity"
+          "inflation",
+          "risk"
         ],
         "scores": {
-          "inflation": 0,
+          "inflation": -1,
           "growth": 0,
           "policy": 0,
           "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-11-28T03-17-01+00-00-1",
-        "title": "Volatile stock market confronts jobs data, rate view as next tests",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests-5053316",
-        "confidence": "high",
-        "sentiment_label": "neutral",
-        "sentiment_confidence": 0.8796663880348206,
-        "summary_label": "neutral-financial-sentiment",
-        "macro_score": 4,
-        "macro_buckets": [
-          "labor"
-        ],
-        "themes": [
-          "uncategorized"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 0,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": 0
+          "risk": -1
         }
       }
     ],
     "bucket_views": [
       {
-        "name": "policy",
-        "label": "neutral news sentiment",
-        "score": 0,
+        "name": "energy",
+        "label": "negative news sentiment",
+        "score": -1,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-11-28T03-17-01+00-00-3",
-            "title": "Brazil central bank to offer $2 billion in dollar auctions Monday",
+            "doc_id": "www.investing.com-2026-11-29T02-01-27+00-00-10",
+            "title": "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/brazil-central-bank-to-offer-2-billion-in-dollar-auctions-monday-93CH-5053913",
+            "url": "https://www.investing.com/news/economy-news/iran-war-intensifies-maritime-risks-as-opec-prepares-for-oil-supply-talks-5054196",
             "confidence": "medium",
-            "sentiment_label": "neutral",
-            "sentiment_confidence": 0.8179991841316223,
-            "summary_label": "neutral-financial-sentiment",
-            "macro_score": 6,
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.6844516396522522,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 7,
             "macro_buckets": [
-              "policy",
-              "fx"
+              "energy"
             ],
             "themes": [
-              "policy",
-              "liquidity"
+              "inflation",
+              "risk"
             ],
             "scores": {
-              "inflation": 0,
+              "inflation": -1,
               "growth": 0,
               "policy": 0,
               "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "fx",
-        "label": "neutral news sentiment",
-        "score": 0,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-11-28T03-17-01+00-00-3",
-            "title": "Brazil central bank to offer $2 billion in dollar auctions Monday",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/brazil-central-bank-to-offer-2-billion-in-dollar-auctions-monday-93CH-5053913",
-            "confidence": "medium",
-            "sentiment_label": "neutral",
-            "sentiment_confidence": 0.8179991841316223,
-            "summary_label": "neutral-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy",
-              "liquidity"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "labor",
-        "label": "neutral news sentiment",
-        "score": 0,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-11-28T03-17-01+00-00-1",
-            "title": "Volatile stock market confronts jobs data, rate view as next tests",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests-5053316",
-            "confidence": "high",
-            "sentiment_label": "neutral",
-            "sentiment_confidence": 0.8796663880348206,
-            "summary_label": "neutral-financial-sentiment",
-            "macro_score": 4,
-            "macro_buckets": [
-              "labor"
-            ],
-            "themes": [
-              "uncategorized"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
+              "risk": -1
             }
           }
         ]

@@ -1,29 +1,15 @@
 [
   {
-    "id": "www.investing.com-2026-11-28T03-17-01+00-00-3",
+    "id": "www.investing.com-2026-11-29T02-01-27+00-00-10",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-11-28T03:17:01+00:00",
-    "title": "Brazil central bank to offer $2 billion in dollar auctions Monday",
+    "published_at": "2026-11-29T02:01:27+00:00",
+    "title": "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/brazil-central-bank-to-offer-2-billion-in-dollar-auctions-monday-93CH-5053913",
-    "macro_score": 6,
+    "url": "https://www.investing.com/news/economy-news/iran-war-intensifies-maritime-risks-as-opec-prepares-for-oil-supply-talks-5054196",
+    "macro_score": 7,
     "macro_buckets": [
-      "policy",
-      "fx"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-11-28T03-17-01+00-00-1",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-11-28T03:17:01+00:00",
-    "title": "Volatile stock market confronts jobs data, rate view as next tests",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests-5053316",
-    "macro_score": 4,
-    "macro_buckets": [
-      "labor"
+      "energy"
     ]
   }
 ]
