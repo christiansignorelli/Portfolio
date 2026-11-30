@@ -1,12 +1,12 @@
 [
   {
     "date": "2026-11-29",
-    "daily_brief": "2026-11-29: 1 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
+    "daily_brief": "2026-11-29: 1 unique articles were analyzed. Top theme: policy. There was not enough coverage for a reliable daily sentiment read.",
     "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
     "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
     "market_checks": [],
     "feed_sources": [
-      "https://www.investing.com/rss/news_14.rss"
+      "https://www.marketwatch.com/rss/topstories"
     ],
     "market_snapshot": [
       {
@@ -60,7 +60,7 @@
       "positive_pct": 0.0,
       "neutral_pct": 0.0,
       "negative_pct": 100.0,
-      "average_confidence": 0.684
+      "average_confidence": 0.914
     },
     "market_regime": {
       "label": "risk_on",
@@ -85,60 +85,388 @@
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-11-29T02-01-27+00-00-10",
-        "title": "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/iran-war-intensifies-maritime-risks-as-opec-prepares-for-oil-supply-talks-5054196",
-        "confidence": "medium",
+        "doc_id": "www.marketwatch.com-2026-11-29T14-00-00+00-00-7",
+        "title": "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
+        "source": "www.marketwatch.com",
+        "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+        "confidence": "high",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.6844516396522522,
+        "sentiment_confidence": 0.9136773347854614,
         "summary_label": "negative-financial-sentiment",
-        "macro_score": 7,
+        "macro_score": 5,
         "macro_buckets": [
-          "energy"
+          "policy"
         ],
         "themes": [
-          "inflation",
-          "risk"
+          "policy"
         ],
         "scores": {
-          "inflation": -1,
+          "inflation": 0,
           "growth": 0,
-          "policy": 0,
+          "policy": -2,
           "liquidity": 0,
-          "risk": -1
+          "risk": 0
         }
       }
     ],
     "bucket_views": [
       {
-        "name": "energy",
+        "name": "policy",
         "label": "negative news sentiment",
-        "score": -1,
+        "score": -2,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-11-29T02-01-27+00-00-10",
-            "title": "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/iran-war-intensifies-maritime-risks-as-opec-prepares-for-oil-supply-talks-5054196",
-            "confidence": "medium",
+            "doc_id": "www.marketwatch.com-2026-11-29T14-00-00+00-00-7",
+            "title": "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+            "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.6844516396522522,
+            "sentiment_confidence": 0.9136773347854614,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 7,
+            "macro_score": 5,
             "macro_buckets": [
-              "energy"
+              "policy"
             ],
             "themes": [
-              "inflation",
-              "risk"
+              "policy"
             ],
             "scores": {
-              "inflation": -1,
+              "inflation": 0,
+              "growth": 0,
+              "policy": -2,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      }
+    ],
+    "debug_documents": []
+  },
+  {
+    "date": "2026-11-30",
+    "daily_brief": "2026-11-30: 4 unique articles were analyzed. News sentiment was positive. Top theme: policy.",
+    "macro_read": "Macro read: Policy coverage showed a predominantly positive tone.",
+    "market_confirmation": "News sentiment and the market\u2019s risk response moved in the same direction.",
+    "market_checks": [],
+    "feed_sources": [
+      "https://www.investing.com/rss/news_14.rss"
+    ],
+    "market_snapshot": [
+      {
+        "symbol": "SPY",
+        "label": "US equities",
+        "return_1d": 1.62,
+        "return_5d": 1.74,
+        "close": 728.3200073242188
+      },
+      {
+        "symbol": "TLT",
+        "label": "Long-duration Treasuries",
+        "return_1d": -1.18,
+        "return_5d": 1.14,
+        "close": 81.2699966430664
+      },
+      {
+        "symbol": "UUP",
+        "label": "US dollar proxy",
+        "return_1d": 0.41,
+        "return_5d": 0.3,
+        "close": 29.719999313354492
+      },
+      {
+        "symbol": "USO",
+        "label": "Oil proxy",
+        "return_1d": -1.52,
+        "return_5d": -0.23,
+        "close": 137.77000427246094
+      },
+      {
+        "symbol": "HYG",
+        "label": "High yield credit",
+        "return_1d": 0.12,
+        "return_5d": 0.1,
+        "close": 76.61000061035156
+      },
+      {
+        "symbol": "GLD",
+        "label": "Gold",
+        "return_1d": 2.12,
+        "return_5d": -0.23,
+        "close": 334.3999938964844
+      }
+    ],
+    "news_sentiment": {
+      "label": "positive",
+      "score": 0.25,
+      "display_score": 0.25,
+      "unique_documents": 4,
+      "positive_pct": 50.0,
+      "neutral_pct": 25.0,
+      "negative_pct": 25.0,
+      "average_confidence": 0.759
+    },
+    "market_regime": {
+      "label": "risk_on",
+      "score": 0.45,
+      "signals_used": 4,
+      "signals_available": 4,
+      "contributions": {
+        "SPY": 0.4,
+        "HYG": 0.0,
+        "TLT": 0.15,
+        "GLD": -0.1
+      },
+      "explanation": "Primary market proxies showed a broadly risk-on response.",
+      "data_quality_status": "complete"
+    },
+    "confirmation": {
+      "status": "confirmed",
+      "label": "Confirmed",
+      "explanation": "News sentiment and the market\u2019s risk response moved in the same direction.",
+      "news_label": "positive",
+      "market_label": "risk_on"
+    },
+    "analyzed_coverage": [
+      {
+        "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-4",
+        "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807",
+        "confidence": "low",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.5424202680587769,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 8,
+        "macro_buckets": [
+          "policy",
+          "fx"
+        ],
+        "themes": [
+          "policy"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": -1,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-9",
+        "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/boj-likely-to-raise-rates-in-december-may-reach-225-next-year-maeda-says-5054733",
+        "confidence": "medium",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.8384943008422852,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "policy"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 1,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-2",
+        "title": "BOJ chief signals strong chance of December rate hike",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797",
+        "confidence": "medium",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.7764385342597961,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "uncategorized"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-10",
+        "title": "Volatile stock market confronts jobs data, rate view as next tests",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510",
+        "confidence": "high",
+        "sentiment_label": "neutral",
+        "sentiment_confidence": 0.8796663880348206,
+        "summary_label": "neutral-financial-sentiment",
+        "macro_score": 4,
+        "macro_buckets": [
+          "labor"
+        ],
+        "themes": [
+          "uncategorized"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      }
+    ],
+    "bucket_views": [
+      {
+        "name": "policy",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-4",
+            "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807",
+            "confidence": "low",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.5424202680587769,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 8,
+            "macro_buckets": [
+              "policy",
+              "fx"
+            ],
+            "themes": [
+              "policy"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": -1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-9",
+            "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/boj-likely-to-raise-rates-in-december-may-reach-225-next-year-maeda-says-5054733",
+            "confidence": "medium",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.8384943008422852,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "policy"
+            ],
+            "themes": [
+              "policy"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-2",
+            "title": "BOJ chief signals strong chance of December rate hike",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797",
+            "confidence": "medium",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.7764385342597961,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "policy"
+            ],
+            "themes": [
+              "uncategorized"
+            ],
+            "scores": {
+              "inflation": 0,
               "growth": 0,
               "policy": 0,
               "liquidity": 0,
-              "risk": -1
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "fx",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-4",
+            "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807",
+            "confidence": "low",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.5424202680587769,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 8,
+            "macro_buckets": [
+              "policy",
+              "fx"
+            ],
+            "themes": [
+              "policy"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": -1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "labor",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-11-30T02-41-49+00-00-10",
+            "title": "Volatile stock market confronts jobs data, rate view as next tests",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510",
+            "confidence": "high",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.8796663880348206,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 4,
+            "macro_buckets": [
+              "labor"
+            ],
+            "themes": [
+              "uncategorized"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
             }
           }
         ]
