@@ -1,68 +1,31 @@
 [
   {
-    "id": "www.investing.com-2026-11-30T02-41-49+00-00-4",
+    "id": "www.investing.com-2026-12-01T09-55-18+00-00-1",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-11-30T02:41:49+00:00",
-    "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+    "published_at": "2026-12-01T09:55:18+00:00",
+    "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807",
-    "macro_score": 8,
+    "url": "https://www.investing.com/news/economy-news/euro-zone-manufacturing-growth-at-412year-high-in-november-but-supply-strains-push-up-prices-pmi-shows-5057777",
+    "macro_score": 11,
     "macro_buckets": [
-      "policy",
+      "inflation",
+      "growth",
       "fx"
     ]
   },
   {
-    "id": "www.investing.com-2026-11-30T02-41-49+00-00-2",
+    "id": "www.investing.com-2026-12-01T09-55-18+00-00-9",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-11-30T02:41:49+00:00",
-    "title": "BOJ chief signals strong chance of December rate hike",
+    "published_at": "2026-12-01T09:55:18+00:00",
+    "title": "Dollar wobbles near 20-month high before US labour data",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797",
+    "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
     "macro_score": 6,
     "macro_buckets": [
-      "policy"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-11-30T02-41-49+00-00-9",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-11-30T02:41:49+00:00",
-    "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/boj-likely-to-raise-rates-in-december-may-reach-225-next-year-maeda-says-5054733",
-    "macro_score": 6,
-    "macro_buckets": [
-      "policy"
-    ]
-  },
-  {
-    "id": "www.marketwatch.com-2026-11-29T14-00-00+00-00-7",
-    "source": "www.marketwatch.com",
-    "feed_url": "https://www.marketwatch.com/rss/topstories",
-    "published_at": "2026-11-29T14:00:00+00:00",
-    "title": "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
-    "body": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-    "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-    "macro_score": 5,
-    "macro_buckets": [
-      "policy"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-11-30T02-41-49+00-00-10",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-11-30T02:41:49+00:00",
-    "title": "Volatile stock market confronts jobs data, rate view as next tests",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510",
-    "macro_score": 4,
-    "macro_buckets": [
-      "labor"
+      "labor",
+      "fx"
     ]
   }
 ]
