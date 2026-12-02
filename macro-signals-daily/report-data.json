@@ -1,137 +1,261 @@
 [
   {
-    "date": "2026-12-01",
-    "daily_brief": "2026-12-01: 2 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
-    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
-    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
+    "date": "2026-12-02",
+    "daily_brief": "2026-12-02: 7 unique articles were analyzed. News sentiment was neutral. Top theme: policy.",
+    "macro_read": "Macro read: coverage across policy, inflation, growth was broadly neutral or mixed.",
+    "market_confirmation": "Both news sentiment and the broader market response were broadly neutral.",
     "market_checks": [],
     "feed_sources": [
-      "https://www.investing.com/rss/news_14.rss"
+      "https://www.investing.com/rss/news_14.rss",
+      "https://www.marketwatch.com/rss/topstories"
     ],
     "market_snapshot": [
       {
         "symbol": "SPY",
         "label": "US equities",
-        "return_1d": 0.63,
-        "return_5d": 6.25,
-        "close": 732.9199829101562
+        "return_1d": -0.02,
+        "return_5d": 2.8,
+        "close": 738.9000244140625
       },
       {
         "symbol": "TLT",
         "label": "Long-duration Treasuries",
-        "return_1d": 0.3,
-        "return_5d": 0.07,
-        "close": 81.51000213623047
+        "return_1d": -0.04,
+        "return_5d": -2.02,
+        "close": 79.84500122070312
       },
       {
         "symbol": "UUP",
         "label": "US dollar proxy",
-        "return_1d": 0.37,
-        "return_5d": 0.71,
-        "close": 29.829999923706055
+        "return_1d": 0.17,
+        "return_5d": 1.11,
+        "close": 29.959999084472656
       },
       {
         "symbol": "USO",
         "label": "Oil proxy",
-        "return_1d": -0.22,
-        "return_5d": -1.55,
-        "close": 137.47000122070312
+        "return_1d": 0.54,
+        "return_5d": 6.57,
+        "close": 144.3300018310547
       },
       {
         "symbol": "HYG",
         "label": "High yield credit",
-        "return_1d": 0.01,
-        "return_5d": 0.38,
-        "close": 76.62000274658203
+        "return_1d": 0.12,
+        "return_5d": -0.13,
+        "close": 76.33000183105469
       },
       {
         "symbol": "GLD",
         "label": "Gold",
-        "return_1d": -0.67,
-        "return_5d": 2.87,
-        "close": 332.1499938964844
+        "return_1d": 0.9,
+        "return_5d": 2.51,
+        "close": 333.6050109863281
       }
     ],
     "news_sentiment": {
-      "label": "insufficient_data",
-      "score": -1.0,
-      "display_score": -1.0,
-      "unique_documents": 2,
-      "positive_pct": 0.0,
+      "label": "neutral",
+      "score": -0.14285714285714285,
+      "display_score": -0.14,
+      "unique_documents": 7,
+      "positive_pct": 42.9,
       "neutral_pct": 0.0,
-      "negative_pct": 100.0,
-      "average_confidence": 0.69
+      "negative_pct": 57.1,
+      "average_confidence": 0.679
     },
     "market_regime": {
-      "label": "risk_on",
-      "score": 0.35,
+      "label": "mixed",
+      "score": -0.1,
       "signals_used": 4,
       "signals_available": 4,
       "contributions": {
-        "SPY": 0.4,
+        "SPY": 0.0,
         "HYG": 0.0,
-        "TLT": -0.15,
-        "GLD": 0.1
+        "TLT": 0.0,
+        "GLD": -0.1
       },
-      "explanation": "Primary market proxies showed a broadly risk-on response.",
+      "explanation": "The major market proxies gave a mixed risk signal.",
       "data_quality_status": "complete"
     },
     "confirmation": {
-      "status": "insufficient_data",
-      "label": "Insufficient data",
-      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
-      "news_label": "insufficient_data",
-      "market_label": "risk_on"
+      "status": "neutral",
+      "label": "Neutral",
+      "explanation": "Both news sentiment and the broader market response were broadly neutral.",
+      "news_label": "neutral",
+      "market_label": "mixed"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-01T09-55-18+00-00-1",
-        "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
+        "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-1",
+        "title": "ECB\u2019s Lane says euro zone inflation expectations remain anchored",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/euro-zone-manufacturing-growth-at-412year-high-in-november-but-supply-strains-push-up-prices-pmi-shows-5057777",
-        "confidence": "low",
+        "url": "https://www.investing.com/news/economy-news/ecbs-lane-says-euro-zone-inflation-expectations-remain-anchored-93CH-5062111",
+        "confidence": "high",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.5188673138618469,
+        "sentiment_confidence": 0.8948510885238647,
         "summary_label": "negative-financial-sentiment",
-        "macro_score": 11,
+        "macro_score": 9,
         "macro_buckets": [
+          "policy",
           "inflation",
-          "growth",
           "fx"
         ],
         "themes": [
           "inflation",
+          "policy"
+        ],
+        "scores": {
+          "inflation": -2,
+          "growth": 0,
+          "policy": -2,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-6",
+        "title": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
+        "confidence": "low",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.63466477394104,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 9,
+        "macro_buckets": [
+          "policy",
+          "fx"
+        ],
+        "themes": [
+          "policy"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 1,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.marketwatch.com-2026-12-02T13-27-00+00-00-10",
+        "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn\u2019t going away.",
+        "source": "www.marketwatch.com",
+        "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+        "confidence": "low",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.6178104281425476,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 8,
+        "macro_buckets": [
+          "labor"
+        ],
+        "themes": [
           "growth"
         ],
         "scores": {
-          "inflation": -1,
-          "growth": -1,
+          "inflation": 0,
+          "growth": 1,
           "policy": 0,
           "liquidity": 0,
           "risk": 0
         }
       },
       {
-        "doc_id": "www.investing.com-2026-12-01T09-55-18+00-00-9",
-        "title": "Dollar wobbles near 20-month high before US labour data",
+        "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-2",
+        "title": "ECB\u2019s Lane sees no sign of unmoored inflation expectations",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
-        "confidence": "high",
+        "url": "https://www.investing.com/news/economy-news/ecbs-lane-sees-no-sign-of-unmoored-inflation-expectations-5062098",
+        "confidence": "medium",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.8610010743141174,
+        "sentiment_confidence": 0.6883282661437988,
         "summary_label": "negative-financial-sentiment",
         "macro_score": 6,
         "macro_buckets": [
-          "labor",
-          "fx"
+          "policy",
+          "inflation"
         ],
         "themes": [
-          "uncategorized"
+          "inflation",
+          "policy"
+        ],
+        "scores": {
+          "inflation": -1,
+          "growth": 0,
+          "policy": -1,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-4",
+        "title": "ECB chief economist tells Die Zeit he backs December rate hike",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-5062101",
+        "confidence": "low",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.596268892288208,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "policy"
         ],
         "scores": {
           "inflation": 0,
           "growth": 0,
-          "policy": 0,
+          "policy": -1,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-7",
+        "title": "Citi now sees Fed hiking rates in January after December move",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/citi-now-sees-fed-hiking-rates-in-january-after-december-move-93CH-5062042",
+        "confidence": "low",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.5899203419685364,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "policy"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": -1,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-10",
+        "title": "Brazil economy contracts for first time since 2021 as high rates bite",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/brazil-economy-contracts-for-first-time-since-2021-as-high-rates-hit-demand-5061351",
+        "confidence": "medium",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.7311775088310242,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 4,
+        "macro_buckets": [
+          "policy",
+          "growth"
+        ],
+        "themes": [
+          "policy"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 1,
           "liquidity": 0,
           "risk": 0
         }
@@ -139,32 +263,174 @@
     ],
     "bucket_views": [
       {
-        "name": "inflation",
+        "name": "policy",
         "label": "negative news sentiment",
-        "score": -1,
+        "score": -3,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-01T09-55-18+00-00-1",
-            "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
+            "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-1",
+            "title": "ECB\u2019s Lane says euro zone inflation expectations remain anchored",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/euro-zone-manufacturing-growth-at-412year-high-in-november-but-supply-strains-push-up-prices-pmi-shows-5057777",
-            "confidence": "low",
+            "url": "https://www.investing.com/news/economy-news/ecbs-lane-says-euro-zone-inflation-expectations-remain-anchored-93CH-5062111",
+            "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.5188673138618469,
+            "sentiment_confidence": 0.8948510885238647,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 11,
+            "macro_score": 9,
             "macro_buckets": [
+              "policy",
               "inflation",
-              "growth",
               "fx"
             ],
             "themes": [
               "inflation",
-              "growth"
+              "policy"
+            ],
+            "scores": {
+              "inflation": -2,
+              "growth": 0,
+              "policy": -2,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-6",
+            "title": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
+            "confidence": "low",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.63466477394104,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 9,
+            "macro_buckets": [
+              "policy",
+              "fx"
+            ],
+            "themes": [
+              "policy"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-2",
+            "title": "ECB\u2019s Lane sees no sign of unmoored inflation expectations",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/ecbs-lane-sees-no-sign-of-unmoored-inflation-expectations-5062098",
+            "confidence": "medium",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.6883282661437988,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "policy",
+              "inflation"
+            ],
+            "themes": [
+              "inflation",
+              "policy"
             ],
             "scores": {
               "inflation": -1,
-              "growth": -1,
+              "growth": 0,
+              "policy": -1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "inflation",
+        "label": "negative news sentiment",
+        "score": -3,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-1",
+            "title": "ECB\u2019s Lane says euro zone inflation expectations remain anchored",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/ecbs-lane-says-euro-zone-inflation-expectations-remain-anchored-93CH-5062111",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.8948510885238647,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 9,
+            "macro_buckets": [
+              "policy",
+              "inflation",
+              "fx"
+            ],
+            "themes": [
+              "inflation",
+              "policy"
+            ],
+            "scores": {
+              "inflation": -2,
+              "growth": 0,
+              "policy": -2,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-2",
+            "title": "ECB\u2019s Lane sees no sign of unmoored inflation expectations",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/ecbs-lane-sees-no-sign-of-unmoored-inflation-expectations-5062098",
+            "confidence": "medium",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.6883282661437988,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "policy",
+              "inflation"
+            ],
+            "themes": [
+              "inflation",
+              "policy"
+            ],
+            "scores": {
+              "inflation": -1,
+              "growth": 0,
+              "policy": -1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "labor",
+        "label": "positive news sentiment",
+        "score": 1,
+        "documents": [
+          {
+            "doc_id": "www.marketwatch.com-2026-12-02T13-27-00+00-00-10",
+            "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn\u2019t going away.",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+            "confidence": "low",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.6178104281425476,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 8,
+            "macro_buckets": [
+              "labor"
+            ],
+            "themes": [
+              "growth"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 1,
               "policy": 0,
               "liquidity": 0,
               "risk": 0
@@ -174,123 +440,30 @@
       },
       {
         "name": "growth",
-        "label": "negative news sentiment",
-        "score": -1,
+        "label": "positive news sentiment",
+        "score": 1,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-01T09-55-18+00-00-1",
-            "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
+            "doc_id": "www.investing.com-2026-12-02T16-46-09+00-00-10",
+            "title": "Brazil economy contracts for first time since 2021 as high rates bite",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/euro-zone-manufacturing-growth-at-412year-high-in-november-but-supply-strains-push-up-prices-pmi-shows-5057777",
-            "confidence": "low",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.5188673138618469,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 11,
+            "url": "https://www.investing.com/news/economy-news/brazil-economy-contracts-for-first-time-since-2021-as-high-rates-hit-demand-5061351",
+            "confidence": "medium",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.7311775088310242,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 4,
             "macro_buckets": [
-              "inflation",
-              "growth",
-              "fx"
-            ],
-            "themes": [
-              "inflation",
+              "policy",
               "growth"
             ],
-            "scores": {
-              "inflation": -1,
-              "growth": -1,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "labor",
-        "label": "negative news sentiment",
-        "score": -1,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-01T09-55-18+00-00-9",
-            "title": "Dollar wobbles near 20-month high before US labour data",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
-            "confidence": "high",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.8610010743141174,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "labor",
-              "fx"
-            ],
             "themes": [
-              "uncategorized"
+              "policy"
             ],
             "scores": {
               "inflation": 0,
               "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "fx",
-        "label": "neutral news sentiment",
-        "score": 0,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-01T09-55-18+00-00-1",
-            "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/euro-zone-manufacturing-growth-at-412year-high-in-november-but-supply-strains-push-up-prices-pmi-shows-5057777",
-            "confidence": "low",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.5188673138618469,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 11,
-            "macro_buckets": [
-              "inflation",
-              "growth",
-              "fx"
-            ],
-            "themes": [
-              "inflation",
-              "growth"
-            ],
-            "scores": {
-              "inflation": -1,
-              "growth": -1,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-01T09-55-18+00-00-9",
-            "title": "Dollar wobbles near 20-month high before US labour data",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
-            "confidence": "high",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.8610010743141174,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "labor",
-              "fx"
-            ],
-            "themes": [
-              "uncategorized"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 0,
+              "policy": 1,
               "liquidity": 0,
               "risk": 0
             }

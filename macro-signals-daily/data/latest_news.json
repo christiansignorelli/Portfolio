@@ -1,31 +1,98 @@
 [
   {
-    "id": "www.investing.com-2026-12-01T09-55-18+00-00-1",
+    "id": "www.investing.com-2026-12-02T16-46-09+00-00-1",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-01T09:55:18+00:00",
-    "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
+    "published_at": "2026-12-02T16:46:09+00:00",
+    "title": "ECB\u2019s Lane says euro zone inflation expectations remain anchored",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/euro-zone-manufacturing-growth-at-412year-high-in-november-but-supply-strains-push-up-prices-pmi-shows-5057777",
-    "macro_score": 11,
+    "url": "https://www.investing.com/news/economy-news/ecbs-lane-says-euro-zone-inflation-expectations-remain-anchored-93CH-5062111",
+    "macro_score": 9,
     "macro_buckets": [
+      "policy",
       "inflation",
-      "growth",
       "fx"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-01T09-55-18+00-00-9",
+    "id": "www.investing.com-2026-12-02T16-46-09+00-00-6",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-01T09:55:18+00:00",
-    "title": "Dollar wobbles near 20-month high before US labour data",
+    "published_at": "2026-12-02T16:46:09+00:00",
+    "title": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
+    "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
+    "macro_score": 9,
+    "macro_buckets": [
+      "policy",
+      "fx"
+    ]
+  },
+  {
+    "id": "www.marketwatch.com-2026-12-02T13-27-00+00-00-10",
+    "source": "www.marketwatch.com",
+    "feed_url": "https://www.marketwatch.com/rss/topstories",
+    "published_at": "2026-12-02T13:27:00+00:00",
+    "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn\u2019t going away.",
+    "body": "U.S. businesses created 76,000 new jobs in November, ADP said, reflecting a modest increase in hiring this year that paints a picture of a stable but somewhat sluggish labor market.",
+    "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+    "macro_score": 8,
+    "macro_buckets": [
+      "labor"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-02T16-46-09+00-00-2",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-02T16:46:09+00:00",
+    "title": "ECB\u2019s Lane sees no sign of unmoored inflation expectations",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/ecbs-lane-sees-no-sign-of-unmoored-inflation-expectations-5062098",
     "macro_score": 6,
     "macro_buckets": [
-      "labor",
-      "fx"
+      "policy",
+      "inflation"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-02T16-46-09+00-00-4",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-02T16:46:09+00:00",
+    "title": "ECB chief economist tells Die Zeit he backs December rate hike",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-5062101",
+    "macro_score": 6,
+    "macro_buckets": [
+      "policy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-02T16-46-09+00-00-7",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-02T16:46:09+00:00",
+    "title": "Citi now sees Fed hiking rates in January after December move",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/citi-now-sees-fed-hiking-rates-in-january-after-december-move-93CH-5062042",
+    "macro_score": 6,
+    "macro_buckets": [
+      "policy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-02T16-46-09+00-00-10",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-02T16:46:09+00:00",
+    "title": "Brazil economy contracts for first time since 2021 as high rates bite",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/brazil-economy-contracts-for-first-time-since-2021-as-high-rates-hit-demand-5061351",
+    "macro_score": 4,
+    "macro_buckets": [
+      "policy",
+      "growth"
     ]
   }
 ]
