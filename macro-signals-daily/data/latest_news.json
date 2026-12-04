@@ -1,29 +1,43 @@
 [
   {
-    "id": "www.investing.com-2026-12-03T20-59-44+00-00-3",
+    "id": "www.investing.com-2026-12-04T10-38-58+00-00-9",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-03T20:59:44+00:00",
-    "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
+    "published_at": "2026-12-04T10:38:58+00:00",
+    "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
+    "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
     "macro_score": 9,
     "macro_buckets": [
       "policy",
+      "growth",
       "fx"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-03T20-59-44+00-00-2",
+    "id": "www.investing.com-2026-12-04T10-38-58+00-00-6",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-03T20:59:44+00:00",
-    "title": "Trump says US\u00a0should lower interest rates, spoke with Fed Chair\u00a0Warsh",
+    "published_at": "2026-12-04T10:38:58+00:00",
+    "title": "Fed interest rate outlook set to test US stock market\u2019s rebound",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/trump-says-usshould-lower-interest-rates-spoke-with-fed-chairwarsh-5065314",
-    "macro_score": 6,
+    "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound-5066712",
+    "macro_score": 5,
     "macro_buckets": [
       "policy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-04T10-38-58+00-00-5",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-04T10:38:58+00:00",
+    "title": "OECD raises its growth forecasts for the UK economy",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/oecd-raises-its-growth-forecasts-for-the-uk-economy-5066720",
+    "macro_score": 4,
+    "macro_buckets": [
+      "growth"
     ]
   }
 ]
