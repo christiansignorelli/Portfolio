@@ -1,42 +1,16 @@
 [
   {
-    "id": "www.investing.com-2026-12-05T02-54-11+00-00-5",
+    "id": "www.investing.com-2026-12-06T02-18-46+00-00-8",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-05T02:54:11+00:00",
-    "title": "US suffers surprise job losses in November, but labor market not unraveling",
+    "published_at": "2026-12-06T02:18:46+00:00",
+    "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429",
-    "macro_score": 6,
+    "url": "https://www.investing.com/news/economy-news/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs-5068742",
+    "macro_score": 8,
     "macro_buckets": [
-      "labor"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-05T02-54-11+00-00-6",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-05T02:54:11+00:00",
-    "title": "AI adoption could boost euro zone productivity sharply, ECB\u2019s Vujcic says",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-5066437",
-    "macro_score": 6,
-    "macro_buckets": [
-      "policy",
-      "fx"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-05T02-54-11+00-00-3",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-05T02:54:11+00:00",
-    "title": "Fed interest rate outlook set to test US stocks\u2019 fragile rebound",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound-5066712",
-    "macro_score": 5,
-    "macro_buckets": [
-      "policy"
+      "inflation",
+      "energy"
     ]
   }
 ]
