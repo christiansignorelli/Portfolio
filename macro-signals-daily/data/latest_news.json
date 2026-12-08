@@ -1,12 +1,12 @@
 [
   {
-    "id": "www.investing.com-2026-12-07T02-30-25+00-00-2",
+    "id": "www.investing.com-2026-12-08T07-06-03+00-00-1",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-07T02:30:25+00:00",
-    "title": "Dollar stands tall as traders turn to the Fed",
+    "published_at": "2026-12-08T07:06:03+00:00",
+    "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ\u2019s Shirai says",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
+    "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631",
     "macro_score": 6,
     "macro_buckets": [
       "policy",
@@ -14,42 +14,58 @@
     ]
   },
   {
-    "id": "www.investing.com-2026-12-07T02-30-25+00-00-4",
+    "id": "www.investing.com-2026-12-08T07-06-03+00-00-2",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-07T02:30:25+00:00",
-    "title": "ECB will likely need to hike rates at upcoming meeting, says\u00a0Moulin",
+    "published_at": "2026-12-08T07:06:03+00:00",
+    "title": "Aussie dollar near one-year low after RBA hold, Fed looms",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+    "url": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
     "macro_score": 6,
     "macro_buckets": [
-      "policy"
+      "policy",
+      "fx"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-07T02-30-25+00-00-8",
+    "id": "www.investing.com-2026-12-08T07-06-03+00-00-7",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-07T02:30:25+00:00",
-    "title": "ECB\u2019s Moulin says December rate hike \u2019probably necessary\u2019",
+    "published_at": "2026-12-08T07:06:03+00:00",
+    "title": "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+    "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
     "macro_score": 6,
     "macro_buckets": [
-      "policy"
+      "energy",
+      "fx"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-07T02-30-25+00-00-3",
+    "id": "www.investing.com-2026-12-08T07-06-03+00-00-8",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-07T02:30:25+00:00",
-    "title": "UK jobs market weakens again, recruiters say",
+    "published_at": "2026-12-08T07:06:03+00:00",
+    "title": "RBA keeps rates steady as expected, sees inflation remaining sticky",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/uk-jobs-market-weakens-again-recruiters-say-5069809",
-    "macro_score": 4,
+    "url": "https://www.investing.com/news/economy-news/rba-keeps-rates-steady-as-expected-sees-inflation-remaining-sticky-5072412",
+    "macro_score": 6,
     "macro_buckets": [
-      "labor"
+      "policy",
+      "inflation"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-08T07-06-03+00-00-4",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-08T07:06:03+00:00",
+    "title": "Australia\u2019s central bank keeps policy restrictive, markets eye earlier easing",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
+    "macro_score": 5,
+    "macro_buckets": [
+      "policy"
     ]
   }
 ]

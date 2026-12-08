@@ -1,8 +1,8 @@
 [
   {
-    "date": "2026-12-07",
-    "daily_brief": "2026-12-07: 4 unique articles were analyzed. News sentiment was negative. Top theme: policy.",
-    "macro_read": "Macro read: Policy coverage showed a predominantly negative tone.",
+    "date": "2026-12-08",
+    "daily_brief": "2026-12-08: 5 unique articles were analyzed. News sentiment was negative. Top theme: policy.",
+    "macro_read": "Macro read: Policy, Inflation, Liquidity coverage showed a predominantly negative tone.",
     "market_confirmation": "News sentiment and the market\u2019s risk response moved in the same direction.",
     "market_checks": [],
     "feed_sources": [
@@ -12,66 +12,66 @@
       {
         "symbol": "SPY",
         "label": "US equities",
-        "return_1d": -1.5,
-        "return_5d": -0.03,
-        "close": 728.0800170898438
+        "return_1d": -0.95,
+        "return_5d": -1.61,
+        "close": 721.1400146484375
       },
       {
         "symbol": "TLT",
         "label": "Long-duration Treasuries",
-        "return_1d": 0.8,
-        "return_5d": -0.94,
-        "close": 80.51000213623047
+        "return_1d": 0.15,
+        "return_5d": -1.08,
+        "close": 80.62999725341797
       },
       {
         "symbol": "UUP",
         "label": "US dollar proxy",
-        "return_1d": -0.1,
-        "return_5d": 0.98,
-        "close": 30.010000228881836
+        "return_1d": -0.27,
+        "return_5d": 0.34,
+        "close": 29.93000030517578
       },
       {
         "symbol": "USO",
         "label": "Oil proxy",
-        "return_1d": -1.14,
-        "return_5d": 0.59,
-        "close": 138.5800018310547
+        "return_1d": -2.24,
+        "return_5d": -1.45,
+        "close": 135.47000122070312
       },
       {
         "symbol": "HYG",
         "label": "High yield credit",
-        "return_1d": 0.03,
-        "return_5d": -0.34,
-        "close": 76.3499984741211
+        "return_1d": -0.25,
+        "return_5d": -0.6,
+        "close": 76.16000366210938
       },
       {
         "symbol": "GLD",
         "label": "Gold",
-        "return_1d": 1.19,
-        "return_5d": 3.74,
-        "close": 346.9100036621094
+        "return_1d": -0.15,
+        "return_5d": 4.28,
+        "close": 346.3800048828125
       }
     ],
     "news_sentiment": {
       "label": "negative",
-      "score": -0.5,
-      "display_score": -0.5,
-      "unique_documents": 4,
-      "positive_pct": 25.0,
-      "neutral_pct": 0.0,
-      "negative_pct": 75.0,
-      "average_confidence": 0.64
+      "score": -0.4,
+      "display_score": -0.4,
+      "unique_documents": 5,
+      "positive_pct": 20.0,
+      "neutral_pct": 20.0,
+      "negative_pct": 60.0,
+      "average_confidence": 0.666
     },
     "market_regime": {
       "label": "risk_off",
-      "score": -0.65,
+      "score": -0.75,
       "signals_used": 4,
       "signals_available": 4,
       "contributions": {
         "SPY": -0.4,
-        "HYG": 0.0,
-        "TLT": -0.15,
-        "GLD": -0.1
+        "HYG": -0.35,
+        "TLT": 0.0,
+        "GLD": 0.0
       },
       "explanation": "Primary market proxies showed a broadly risk-off response.",
       "data_quality_status": "complete"
@@ -85,38 +85,39 @@
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-4",
-        "title": "ECB will likely need to hike rates at upcoming meeting, says\u00a0Moulin",
+        "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-1",
+        "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ\u2019s Shirai says",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
-        "confidence": "low",
+        "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631",
+        "confidence": "high",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.6080011129379272,
+        "sentiment_confidence": 0.8907821774482727,
         "summary_label": "negative-financial-sentiment",
         "macro_score": 6,
         "macro_buckets": [
-          "policy"
+          "policy",
+          "fx"
         ],
         "themes": [
-          "policy"
+          "uncategorized"
         ],
         "scores": {
           "inflation": 0,
           "growth": 0,
-          "policy": -1,
+          "policy": 0,
           "liquidity": 0,
           "risk": 0
         }
       },
       {
-        "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-2",
-        "title": "Dollar stands tall as traders turn to the Fed",
+        "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-2",
+        "title": "Aussie dollar near one-year low after RBA hold, Fed looms",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
-        "confidence": "low",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.5228951573371887,
-        "summary_label": "positive-financial-sentiment",
+        "url": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
+        "confidence": "medium",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.8451521992683411,
+        "summary_label": "negative-financial-sentiment",
         "macro_score": 6,
         "macro_buckets": [
           "policy",
@@ -128,50 +129,78 @@
         "scores": {
           "inflation": 0,
           "growth": 0,
-          "policy": 1,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-8",
-        "title": "ECB\u2019s Moulin says December rate hike \u2019probably necessary\u2019",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-        "confidence": "low",
-        "sentiment_label": "negative",
-        "sentiment_confidence": 0.45873570442199707,
-        "summary_label": "negative-financial-sentiment",
-        "macro_score": 6,
-        "macro_buckets": [
-          "policy"
-        ],
-        "themes": [
-          "policy"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 0,
           "policy": -1,
           "liquidity": 0,
           "risk": 0
         }
       },
       {
-        "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-3",
-        "title": "UK jobs market weakens again, recruiters say",
+        "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-8",
+        "title": "RBA keeps rates steady as expected, sees inflation remaining sticky",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/uk-jobs-market-weakens-again-recruiters-say-5069809",
-        "confidence": "high",
-        "sentiment_label": "negative",
-        "sentiment_confidence": 0.9711894392967224,
-        "summary_label": "negative-financial-sentiment",
-        "macro_score": 4,
+        "url": "https://www.investing.com/news/economy-news/rba-keeps-rates-steady-as-expected-sees-inflation-remaining-sticky-5072412",
+        "confidence": "low",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.5259942412376404,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 6,
         "macro_buckets": [
-          "labor"
+          "policy",
+          "inflation"
         ],
         "themes": [
-          "uncategorized"
+          "inflation",
+          "policy"
+        ],
+        "scores": {
+          "inflation": 1,
+          "growth": 0,
+          "policy": 1,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-7",
+        "title": "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
+        "confidence": "low",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.4579818844795227,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "energy",
+          "fx"
+        ],
+        "themes": [
+          "inflation"
+        ],
+        "scores": {
+          "inflation": -1,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-4",
+        "title": "Australia\u2019s central bank keeps policy restrictive, markets eye earlier easing",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
+        "confidence": "low",
+        "sentiment_label": "neutral",
+        "sentiment_confidence": 0.609431266784668,
+        "summary_label": "neutral-financial-sentiment",
+        "macro_score": 5,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "policy",
+          "liquidity"
         ],
         "scores": {
           "inflation": 0,
@@ -185,66 +214,69 @@
     "bucket_views": [
       {
         "name": "policy",
-        "label": "negative news sentiment",
-        "score": -1,
+        "label": "neutral news sentiment",
+        "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-8",
-            "title": "ECB\u2019s Moulin says December rate hike \u2019probably necessary\u2019",
+            "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-1",
+            "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ\u2019s Shirai says",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-            "confidence": "low",
+            "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631",
+            "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.45873570442199707,
+            "sentiment_confidence": 0.8907821774482727,
             "summary_label": "negative-financial-sentiment",
             "macro_score": 6,
             "macro_buckets": [
-              "policy"
+              "policy",
+              "fx"
             ],
             "themes": [
-              "policy"
+              "uncategorized"
             ],
             "scores": {
               "inflation": 0,
               "growth": 0,
-              "policy": -1,
+              "policy": 0,
               "liquidity": 0,
               "risk": 0
             }
           },
           {
-            "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-4",
-            "title": "ECB will likely need to hike rates at upcoming meeting, says\u00a0Moulin",
+            "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-8",
+            "title": "RBA keeps rates steady as expected, sees inflation remaining sticky",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
-            "confidence": "low",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.6080011129379272,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "policy"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": -1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-2",
-            "title": "Dollar stands tall as traders turn to the Fed",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
+            "url": "https://www.investing.com/news/economy-news/rba-keeps-rates-steady-as-expected-sees-inflation-remaining-sticky-5072412",
             "confidence": "low",
             "sentiment_label": "positive",
-            "sentiment_confidence": 0.5228951573371887,
+            "sentiment_confidence": 0.5259942412376404,
             "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "policy",
+              "inflation"
+            ],
+            "themes": [
+              "inflation",
+              "policy"
+            ],
+            "scores": {
+              "inflation": 1,
+              "growth": 0,
+              "policy": 1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-2",
+            "title": "Aussie dollar near one-year low after RBA hold, Fed looms",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
+            "confidence": "medium",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.8451521992683411,
+            "summary_label": "negative-financial-sentiment",
             "macro_score": 6,
             "macro_buckets": [
               "policy",
@@ -256,7 +288,7 @@
             "scores": {
               "inflation": 0,
               "growth": 0,
-              "policy": 1,
+              "policy": -1,
               "liquidity": 0,
               "risk": 0
             }
@@ -269,14 +301,39 @@
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-2",
-            "title": "Dollar stands tall as traders turn to the Fed",
+            "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-1",
+            "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ\u2019s Shirai says",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
-            "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.5228951573371887,
-            "summary_label": "positive-financial-sentiment",
+            "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.8907821774482727,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "policy",
+              "fx"
+            ],
+            "themes": [
+              "uncategorized"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-2",
+            "title": "Aussie dollar near one-year low after RBA hold, Fed looms",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
+            "confidence": "medium",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.8451521992683411,
+            "summary_label": "negative-financial-sentiment",
             "macro_score": 6,
             "macro_buckets": [
               "policy",
@@ -288,6 +345,64 @@
             "scores": {
               "inflation": 0,
               "growth": 0,
+              "policy": -1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-7",
+            "title": "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
+            "confidence": "low",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.4579818844795227,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "energy",
+              "fx"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": -1,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "inflation",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-8",
+            "title": "RBA keeps rates steady as expected, sees inflation remaining sticky",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/rba-keeps-rates-steady-as-expected-sees-inflation-remaining-sticky-5072412",
+            "confidence": "low",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.5259942412376404,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "policy",
+              "inflation"
+            ],
+            "themes": [
+              "inflation",
+              "policy"
+            ],
+            "scores": {
+              "inflation": 1,
+              "growth": 0,
               "policy": 1,
               "liquidity": 0,
               "risk": 0
@@ -296,28 +411,29 @@
         ]
       },
       {
-        "name": "labor",
+        "name": "energy",
         "label": "neutral news sentiment",
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-07T02-30-25+00-00-3",
-            "title": "UK jobs market weakens again, recruiters say",
+            "doc_id": "www.investing.com-2026-12-08T07-06-03+00-00-7",
+            "title": "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/uk-jobs-market-weakens-again-recruiters-say-5069809",
-            "confidence": "high",
+            "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
+            "confidence": "low",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.9711894392967224,
+            "sentiment_confidence": 0.4579818844795227,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 4,
+            "macro_score": 6,
             "macro_buckets": [
-              "labor"
+              "energy",
+              "fx"
             ],
             "themes": [
-              "uncategorized"
+              "inflation"
             ],
             "scores": {
-              "inflation": 0,
+              "inflation": -1,
               "growth": 0,
               "policy": 0,
               "liquidity": 0,
