@@ -1,191 +1,9 @@
 [
   {
-    "date": "2026-12-09",
-    "daily_brief": "2026-12-09: 1 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
-    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
-    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
-    "market_checks": [],
-    "feed_sources": [
-      "https://www.marketwatch.com/rss/topstories"
-    ],
-    "market_snapshot": [
-      {
-        "symbol": "SPY",
-        "label": "US equities",
-        "return_1d": 0.05,
-        "return_5d": -1.91,
-        "close": 724.75
-      },
-      {
-        "symbol": "TLT",
-        "label": "Long-duration Treasuries",
-        "return_1d": 0.86,
-        "return_5d": 1.59,
-        "close": 81.06999969482422
-      },
-      {
-        "symbol": "UUP",
-        "label": "US dollar proxy",
-        "return_1d": -0.1,
-        "return_5d": -0.13,
-        "close": 29.920000076293945
-      },
-      {
-        "symbol": "USO",
-        "label": "Oil proxy",
-        "return_1d": 0.04,
-        "return_5d": -5.66,
-        "close": 137.22000122070312
-      },
-      {
-        "symbol": "HYG",
-        "label": "High yield credit",
-        "return_1d": 0.17,
-        "return_5d": 0.01,
-        "close": 76.33999633789062
-      },
-      {
-        "symbol": "GLD",
-        "label": "Gold",
-        "return_1d": 2.35,
-        "return_5d": 5.16,
-        "close": 352.7099914550781
-      }
-    ],
-    "news_sentiment": {
-      "label": "insufficient_data",
-      "score": 1.0,
-      "display_score": 1.0,
-      "unique_documents": 1,
-      "positive_pct": 100.0,
-      "neutral_pct": 0.0,
-      "negative_pct": 0.0,
-      "average_confidence": 0.744
-    },
-    "market_regime": {
-      "label": "risk_off",
-      "score": -0.25,
-      "signals_used": 4,
-      "signals_available": 4,
-      "contributions": {
-        "SPY": 0.0,
-        "HYG": 0.0,
-        "TLT": -0.15,
-        "GLD": -0.1
-      },
-      "explanation": "Primary market proxies showed a broadly risk-off response.",
-      "data_quality_status": "complete"
-    },
-    "confirmation": {
-      "status": "insufficient_data",
-      "label": "Insufficient data",
-      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
-      "news_label": "insufficient_data",
-      "market_label": "risk_off"
-    },
-    "analyzed_coverage": [
-      {
-        "doc_id": "www.marketwatch.com-2026-12-09T22-27-00+00-00-10",
-        "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-        "source": "www.marketwatch.com",
-        "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-        "confidence": "medium",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.7441267371177673,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 11,
-        "macro_buckets": [
-          "policy",
-          "inflation"
-        ],
-        "themes": [
-          "inflation",
-          "policy"
-        ],
-        "scores": {
-          "inflation": 1,
-          "growth": 0,
-          "policy": 1,
-          "liquidity": 0,
-          "risk": 0
-        }
-      }
-    ],
-    "bucket_views": [
-      {
-        "name": "policy",
-        "label": "positive news sentiment",
-        "score": 1,
-        "documents": [
-          {
-            "doc_id": "www.marketwatch.com-2026-12-09T22-27-00+00-00-10",
-            "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-            "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-            "confidence": "medium",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.7441267371177673,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 11,
-            "macro_buckets": [
-              "policy",
-              "inflation"
-            ],
-            "themes": [
-              "inflation",
-              "policy"
-            ],
-            "scores": {
-              "inflation": 1,
-              "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "inflation",
-        "label": "positive news sentiment",
-        "score": 1,
-        "documents": [
-          {
-            "doc_id": "www.marketwatch.com-2026-12-09T22-27-00+00-00-10",
-            "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-            "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-            "confidence": "medium",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.7441267371177673,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 11,
-            "macro_buckets": [
-              "policy",
-              "inflation"
-            ],
-            "themes": [
-              "inflation",
-              "policy"
-            ],
-            "scores": {
-              "inflation": 1,
-              "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      }
-    ],
-    "debug_documents": []
-  },
-  {
-    "date": "2026-12-10",
-    "daily_brief": "2026-12-10: 6 unique articles were analyzed. News sentiment was positive. Top theme: policy.",
-    "macro_read": "Macro read: Policy, Inflation, Growth coverage showed a predominantly positive tone.",
-    "market_confirmation": "News sentiment and the market reaction diverged. The market may have been responding to other catalysts or information already priced in.",
+    "date": "2026-12-11",
+    "daily_brief": "2026-12-11: 3 unique articles were analyzed. News sentiment was negative. Top theme: liquidity.",
+    "macro_read": "Macro read: Liquidity, Inflation, Policy coverage showed a predominantly negative tone.",
+    "market_confirmation": "News sentiment and the market\u2019s risk response moved in the same direction.",
     "market_checks": [],
     "feed_sources": [
       "https://www.investing.com/rss/news_14.rss"
@@ -194,97 +12,124 @@
       {
         "symbol": "SPY",
         "label": "US equities",
-        "return_1d": 0.05,
-        "return_5d": -1.91,
-        "close": 724.75
+        "return_1d": -2.93,
+        "return_5d": -4.83,
+        "close": 703.5
       },
       {
         "symbol": "TLT",
         "label": "Long-duration Treasuries",
-        "return_1d": 0.86,
-        "return_5d": 1.59,
-        "close": 81.06999969482422
+        "return_1d": 0.59,
+        "return_5d": 2.1,
+        "close": 81.55000305175781
       },
       {
         "symbol": "UUP",
         "label": "US dollar proxy",
-        "return_1d": -0.1,
-        "return_5d": -0.13,
-        "close": 29.920000076293945
+        "return_1d": 1.17,
+        "return_5d": 0.77,
+        "close": 30.270000457763672
       },
       {
         "symbol": "USO",
         "label": "Oil proxy",
-        "return_1d": 0.04,
-        "return_5d": -5.66,
-        "close": 137.22000122070312
+        "return_1d": -0.65,
+        "return_5d": -2.75,
+        "close": 136.3300018310547
       },
       {
         "symbol": "HYG",
         "label": "High yield credit",
-        "return_1d": 0.17,
-        "return_5d": 0.01,
-        "close": 76.33999633789062
+        "return_1d": -0.51,
+        "return_5d": -0.5,
+        "close": 75.94999694824219
       },
       {
         "symbol": "GLD",
         "label": "Gold",
-        "return_1d": 2.35,
-        "return_5d": 5.16,
-        "close": 352.7099914550781
+        "return_1d": -4.13,
+        "return_5d": -1.37,
+        "close": 338.1400146484375
       }
     ],
     "news_sentiment": {
-      "label": "positive",
-      "score": 0.3333333333333333,
-      "display_score": 0.33,
-      "unique_documents": 6,
-      "positive_pct": 66.7,
+      "label": "negative",
+      "score": -1.0,
+      "display_score": -1.0,
+      "unique_documents": 3,
+      "positive_pct": 0.0,
       "neutral_pct": 0.0,
-      "negative_pct": 33.3,
-      "average_confidence": 0.715
+      "negative_pct": 100.0,
+      "average_confidence": 0.664
     },
     "market_regime": {
       "label": "risk_off",
-      "score": -0.25,
+      "score": -0.8,
       "signals_used": 4,
       "signals_available": 4,
       "contributions": {
-        "SPY": 0.0,
-        "HYG": 0.0,
+        "SPY": -0.4,
+        "HYG": -0.35,
         "TLT": -0.15,
-        "GLD": -0.1
+        "GLD": 0.1
       },
       "explanation": "Primary market proxies showed a broadly risk-off response.",
       "data_quality_status": "complete"
     },
     "confirmation": {
-      "status": "divergent",
-      "label": "Divergent",
-      "explanation": "News sentiment and the market reaction diverged. The market may have been responding to other catalysts or information already priced in.",
-      "news_label": "positive",
+      "status": "confirmed",
+      "label": "Confirmed",
+      "explanation": "News sentiment and the market\u2019s risk response moved in the same direction.",
+      "news_label": "negative",
       "market_label": "risk_off"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-5",
-        "title": "Dollar firms after Fed\u2019s hawkish hike; weak yen spurs trader caution",
+        "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-5",
+        "title": "European shares hit two-week low as energy and banks lead selloff",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056",
-        "confidence": "medium",
+        "url": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
+        "confidence": "high",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.654797375202179,
+        "sentiment_confidence": 0.9147791266441345,
         "summary_label": "negative-financial-sentiment",
-        "macro_score": 10,
+        "macro_score": 9,
         "macro_buckets": [
-          "policy",
+          "energy",
+          "liquidity",
           "fx"
         ],
         "themes": [
-          "policy"
+          "liquidity"
         ],
         "scores": {
           "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": -2,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-10",
+        "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
+        "confidence": "low",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.589378833770752,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 8,
+        "macro_buckets": [
+          "policy",
+          "inflation"
+        ],
+        "themes": [
+          "inflation",
+          "policy"
+        ],
+        "scores": {
+          "inflation": -1,
           "growth": 0,
           "policy": -1,
           "liquidity": 0,
@@ -292,129 +137,25 @@
         }
       },
       {
-        "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-2",
-        "title": "European shares slip as Fed signals more hikes; tech weighs",
+        "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-6",
+        "title": "Stocks slide as AI fears linger, boosting US bonds",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/european-shares-slip-as-fed-signals-more-hikes-tech-weighs-5078398",
-        "confidence": "high",
-        "sentiment_label": "negative",
-        "sentiment_confidence": 0.9518030881881714,
-        "summary_label": "negative-financial-sentiment",
-        "macro_score": 9,
-        "macro_buckets": [
-          "policy",
-          "fx"
-        ],
-        "themes": [
-          "policy"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 0,
-          "policy": -2,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-7",
-        "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5077870",
-        "confidence": "high",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.9159408807754517,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 9,
-        "macro_buckets": [
-          "policy",
-          "inflation"
-        ],
-        "themes": [
-          "inflation",
-          "policy"
-        ],
-        "scores": {
-          "inflation": 2,
-          "growth": 0,
-          "policy": 2,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-10",
-        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
-        "confidence": "medium",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.6804621815681458,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 9,
-        "macro_buckets": [
-          "policy",
-          "inflation"
-        ],
-        "themes": [
-          "inflation",
-          "policy"
-        ],
-        "scores": {
-          "inflation": 1,
-          "growth": 0,
-          "policy": 1,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-8",
-        "title": "Analysis-Investors brace for growth risks as Fed signals more rate hikes",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/analysisinvestors-brace-for-growth-risks-as-fed-signals-more-rate-hikes-5078209",
+        "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
         "confidence": "low",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.38357076048851013,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 9,
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.4867016673088074,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 4,
         "macro_buckets": [
-          "policy",
-          "growth"
+          "rates"
         ],
         "themes": [
-          "growth",
-          "policy",
-          "risk"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 1,
-          "policy": 1,
-          "liquidity": 0,
-          "risk": 1
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-3",
-        "title": "Morgan Stanley, Barclays see more Fed rate hikes in 2027 after hawkish policy meeting",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-5078169",
-        "confidence": "medium",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.704160213470459,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 6,
-        "macro_buckets": [
-          "policy"
-        ],
-        "themes": [
-          "policy"
+          "uncategorized"
         ],
         "scores": {
           "inflation": 0,
           "growth": 0,
-          "policy": 1,
+          "policy": 0,
           "liquidity": 0,
           "risk": 0
         }
@@ -422,59 +163,66 @@
     ],
     "bucket_views": [
       {
-        "name": "inflation",
-        "label": "positive news sentiment",
-        "score": 3,
+        "name": "liquidity",
+        "label": "negative news sentiment",
+        "score": -2,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-7",
-            "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
+            "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-5",
+            "title": "European shares hit two-week low as energy and banks lead selloff",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5077870",
+            "url": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
             "confidence": "high",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.9159408807754517,
-            "summary_label": "positive-financial-sentiment",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.9147791266441345,
+            "summary_label": "negative-financial-sentiment",
             "macro_score": 9,
             "macro_buckets": [
-              "policy",
-              "inflation"
+              "energy",
+              "liquidity",
+              "fx"
             ],
             "themes": [
-              "inflation",
-              "policy"
+              "liquidity"
             ],
             "scores": {
-              "inflation": 2,
+              "inflation": 0,
               "growth": 0,
-              "policy": 2,
-              "liquidity": 0,
+              "policy": 0,
+              "liquidity": -2,
               "risk": 0
             }
-          },
+          }
+        ]
+      },
+      {
+        "name": "energy",
+        "label": "negative news sentiment",
+        "score": -1,
+        "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-10",
-            "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+            "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-5",
+            "title": "European shares hit two-week low as energy and banks lead selloff",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
-            "confidence": "medium",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.6804621815681458,
-            "summary_label": "positive-financial-sentiment",
+            "url": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.9147791266441345,
+            "summary_label": "negative-financial-sentiment",
             "macro_score": 9,
             "macro_buckets": [
-              "policy",
-              "inflation"
+              "energy",
+              "liquidity",
+              "fx"
             ],
             "themes": [
-              "inflation",
-              "policy"
+              "liquidity"
             ],
             "scores": {
-              "inflation": 1,
+              "inflation": 0,
               "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
+              "policy": 0,
+              "liquidity": -2,
               "risk": 0
             }
           }
@@ -482,44 +230,19 @@
       },
       {
         "name": "policy",
-        "label": "positive news sentiment",
-        "score": 2,
+        "label": "negative news sentiment",
+        "score": -1,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-5",
-            "title": "Dollar firms after Fed\u2019s hawkish hike; weak yen spurs trader caution",
+            "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-10",
+            "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056",
-            "confidence": "medium",
+            "url": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
+            "confidence": "low",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.654797375202179,
+            "sentiment_confidence": 0.589378833770752,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 10,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": -1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-7",
-            "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5077870",
-            "confidence": "high",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.9159408807754517,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 9,
+            "macro_score": 8,
             "macro_buckets": [
               "policy",
               "inflation"
@@ -529,127 +252,44 @@
               "policy"
             ],
             "scores": {
-              "inflation": 2,
-              "growth": 0,
-              "policy": 2,
-              "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-2",
-            "title": "European shares slip as Fed signals more hikes; tech weighs",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/european-shares-slip-as-fed-signals-more-hikes-tech-weighs-5078398",
-            "confidence": "high",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.9518030881881714,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 9,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": -2,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "fx",
-        "label": "positive news sentiment",
-        "score": 1,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-5",
-            "title": "Dollar firms after Fed\u2019s hawkish hike; weak yen spurs trader caution",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056",
-            "confidence": "medium",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.654797375202179,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 10,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
+              "inflation": -1,
               "growth": 0,
               "policy": -1,
               "liquidity": 0,
               "risk": 0
             }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-2",
-            "title": "European shares slip as Fed signals more hikes; tech weighs",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/european-shares-slip-as-fed-signals-more-hikes-tech-weighs-5078398",
-            "confidence": "high",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.9518030881881714,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 9,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": -2,
-              "liquidity": 0,
-              "risk": 0
-            }
           }
         ]
       },
       {
-        "name": "growth",
-        "label": "positive news sentiment",
-        "score": 1,
+        "name": "inflation",
+        "label": "negative news sentiment",
+        "score": -1,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-10T09-42-21+00-00-8",
-            "title": "Analysis-Investors brace for growth risks as Fed signals more rate hikes",
+            "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-10",
+            "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/analysisinvestors-brace-for-growth-risks-as-fed-signals-more-rate-hikes-5078209",
+            "url": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
             "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.38357076048851013,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 9,
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.589378833770752,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 8,
             "macro_buckets": [
               "policy",
-              "growth"
+              "inflation"
             ],
             "themes": [
-              "growth",
-              "policy",
-              "risk"
+              "inflation",
+              "policy"
             ],
             "scores": {
-              "inflation": 0,
-              "growth": 1,
-              "policy": 1,
+              "inflation": -1,
+              "growth": 0,
+              "policy": -1,
               "liquidity": 0,
-              "risk": 1
+              "risk": 0
             }
           }
         ]
