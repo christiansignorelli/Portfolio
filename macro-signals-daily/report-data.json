@@ -1,161 +1,109 @@
 [
   {
     "date": "2026-12-11",
-    "daily_brief": "2026-12-11: 3 unique articles were analyzed. News sentiment was negative. Top theme: liquidity.",
-    "macro_read": "Macro read: Liquidity, Inflation, Policy coverage showed a predominantly negative tone.",
-    "market_confirmation": "News sentiment and the market\u2019s risk response moved in the same direction.",
+    "daily_brief": "2026-12-11: 1 unique articles were analyzed. Top theme: policy. There was not enough coverage for a reliable daily sentiment read.",
+    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
+    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
     "market_checks": [],
     "feed_sources": [
-      "https://www.investing.com/rss/news_14.rss"
+      "https://www.marketwatch.com/rss/topstories"
     ],
     "market_snapshot": [
       {
         "symbol": "SPY",
         "label": "US equities",
-        "return_1d": -2.93,
-        "return_5d": -4.83,
-        "close": 703.5
+        "return_1d": 0.25,
+        "return_5d": -3.13,
+        "close": 705.2899780273438
       },
       {
         "symbol": "TLT",
         "label": "Long-duration Treasuries",
-        "return_1d": 0.59,
-        "return_5d": 2.1,
-        "close": 81.55000305175781
+        "return_1d": 0.28,
+        "return_5d": 1.58,
+        "close": 81.77999877929688
       },
       {
         "symbol": "UUP",
         "label": "US dollar proxy",
-        "return_1d": 1.17,
-        "return_5d": 0.77,
-        "close": 30.270000457763672
+        "return_1d": -0.33,
+        "return_5d": 0.53,
+        "close": 30.170000076293945
       },
       {
         "symbol": "USO",
         "label": "Oil proxy",
-        "return_1d": -0.65,
-        "return_5d": -2.75,
-        "close": 136.3300018310547
+        "return_1d": -5.47,
+        "return_5d": -7.01,
+        "close": 128.8699951171875
       },
       {
         "symbol": "HYG",
         "label": "High yield credit",
-        "return_1d": -0.51,
-        "return_5d": -0.5,
-        "close": 75.94999694824219
+        "return_1d": 0.22,
+        "return_5d": -0.3,
+        "close": 76.12000274658203
       },
       {
         "symbol": "GLD",
         "label": "Gold",
-        "return_1d": -4.13,
-        "return_5d": -1.37,
-        "close": 338.1400146484375
+        "return_1d": 0.78,
+        "return_5d": -1.76,
+        "close": 340.7900085449219
       }
     ],
     "news_sentiment": {
-      "label": "negative",
+      "label": "insufficient_data",
       "score": -1.0,
       "display_score": -1.0,
-      "unique_documents": 3,
+      "unique_documents": 1,
       "positive_pct": 0.0,
       "neutral_pct": 0.0,
       "negative_pct": 100.0,
-      "average_confidence": 0.664
+      "average_confidence": 0.967
     },
     "market_regime": {
-      "label": "risk_off",
-      "score": -0.8,
+      "label": "risk_on",
+      "score": 0.5,
       "signals_used": 4,
       "signals_available": 4,
       "contributions": {
-        "SPY": -0.4,
-        "HYG": -0.35,
+        "SPY": 0.4,
+        "HYG": 0.35,
         "TLT": -0.15,
-        "GLD": 0.1
+        "GLD": -0.1
       },
-      "explanation": "Primary market proxies showed a broadly risk-off response.",
+      "explanation": "Primary market proxies showed a broadly risk-on response.",
       "data_quality_status": "complete"
     },
     "confirmation": {
-      "status": "confirmed",
-      "label": "Confirmed",
-      "explanation": "News sentiment and the market\u2019s risk response moved in the same direction.",
-      "news_label": "negative",
-      "market_label": "risk_off"
+      "status": "insufficient_data",
+      "label": "Insufficient data",
+      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
+      "news_label": "insufficient_data",
+      "market_label": "risk_on"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-5",
-        "title": "European shares hit two-week low as energy and banks lead selloff",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
+        "doc_id": "www.marketwatch.com-2026-12-11T21-41-00+00-00-10",
+        "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+        "source": "www.marketwatch.com",
+        "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
         "confidence": "high",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.9147791266441345,
-        "summary_label": "negative-financial-sentiment",
-        "macro_score": 9,
-        "macro_buckets": [
-          "energy",
-          "liquidity",
-          "fx"
-        ],
-        "themes": [
-          "liquidity"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 0,
-          "policy": 0,
-          "liquidity": -2,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-10",
-        "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
-        "confidence": "low",
-        "sentiment_label": "negative",
-        "sentiment_confidence": 0.589378833770752,
+        "sentiment_confidence": 0.9674717783927917,
         "summary_label": "negative-financial-sentiment",
         "macro_score": 8,
-        "macro_buckets": [
-          "policy",
-          "inflation"
-        ],
-        "themes": [
-          "inflation",
-          "policy"
-        ],
-        "scores": {
-          "inflation": -1,
-          "growth": 0,
-          "policy": -1,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-6",
-        "title": "Stocks slide as AI fears linger, boosting US bonds",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
-        "confidence": "low",
-        "sentiment_label": "negative",
-        "sentiment_confidence": 0.4867016673088074,
-        "summary_label": "negative-financial-sentiment",
-        "macro_score": 4,
         "macro_buckets": [
           "rates"
         ],
         "themes": [
-          "uncategorized"
+          "policy"
         ],
         "scores": {
           "inflation": 0,
           "growth": 0,
-          "policy": 0,
+          "policy": -2,
           "liquidity": 0,
           "risk": 0
         }
@@ -163,131 +111,30 @@
     ],
     "bucket_views": [
       {
-        "name": "liquidity",
-        "label": "negative news sentiment",
-        "score": -2,
+        "name": "rates",
+        "label": "neutral news sentiment",
+        "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-5",
-            "title": "European shares hit two-week low as energy and banks lead selloff",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
+            "doc_id": "www.marketwatch.com-2026-12-11T21-41-00+00-00-10",
+            "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
             "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.9147791266441345,
+            "sentiment_confidence": 0.9674717783927917,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 9,
+            "macro_score": 8,
             "macro_buckets": [
-              "energy",
-              "liquidity",
-              "fx"
+              "rates"
             ],
             "themes": [
-              "liquidity"
+              "policy"
             ],
             "scores": {
               "inflation": 0,
               "growth": 0,
-              "policy": 0,
-              "liquidity": -2,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "energy",
-        "label": "negative news sentiment",
-        "score": -1,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-5",
-            "title": "European shares hit two-week low as energy and banks lead selloff",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
-            "confidence": "high",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.9147791266441345,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 9,
-            "macro_buckets": [
-              "energy",
-              "liquidity",
-              "fx"
-            ],
-            "themes": [
-              "liquidity"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": -2,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "policy",
-        "label": "negative news sentiment",
-        "score": -1,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-10",
-            "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
-            "confidence": "low",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.589378833770752,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 8,
-            "macro_buckets": [
-              "policy",
-              "inflation"
-            ],
-            "themes": [
-              "inflation",
-              "policy"
-            ],
-            "scores": {
-              "inflation": -1,
-              "growth": 0,
-              "policy": -1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "inflation",
-        "label": "negative news sentiment",
-        "score": -1,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-11T10-54-26+00-00-10",
-            "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
-            "confidence": "low",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.589378833770752,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 8,
-            "macro_buckets": [
-              "policy",
-              "inflation"
-            ],
-            "themes": [
-              "inflation",
-              "policy"
-            ],
-            "scores": {
-              "inflation": -1,
-              "growth": 0,
-              "policy": -1,
+              "policy": -2,
               "liquidity": 0,
               "risk": 0
             }
