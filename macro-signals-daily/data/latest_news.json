@@ -1,15 +1,29 @@
 [
   {
-    "id": "www.marketwatch.com-2026-12-11T21-41-00+00-00-10",
+    "id": "www.marketwatch.com-2026-12-12T19-50-00+00-00-4",
     "source": "www.marketwatch.com",
     "feed_url": "https://www.marketwatch.com/rss/topstories",
-    "published_at": "2026-12-11T21:41:00+00:00",
-    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-    "body": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years \u2014 suggesting the rate peaked",
-    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-    "macro_score": 8,
+    "published_at": "2026-12-12T19:50:00+00:00",
+    "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+    "body": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+    "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+    "macro_score": 7,
     "macro_buckets": [
-      "rates"
+      "policy",
+      "energy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-13T09-05-30+00-00-2",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-13T09:05:30+00:00",
+    "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+    "macro_score": 6,
+    "macro_buckets": [
+      "energy"
     ]
   }
 ]

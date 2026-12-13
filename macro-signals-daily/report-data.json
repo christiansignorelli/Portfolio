@@ -1,7 +1,7 @@
 [
   {
-    "date": "2026-12-11",
-    "daily_brief": "2026-12-11: 1 unique articles were analyzed. Top theme: policy. There was not enough coverage for a reliable daily sentiment read.",
+    "date": "2026-12-12",
+    "daily_brief": "2026-12-12: 1 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
     "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
     "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
     "market_checks": [],
@@ -60,7 +60,7 @@
       "positive_pct": 0.0,
       "neutral_pct": 0.0,
       "negative_pct": 100.0,
-      "average_confidence": 0.967
+      "average_confidence": 0.954
     },
     "market_regime": {
       "label": "risk_on",
@@ -85,23 +85,25 @@
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.marketwatch.com-2026-12-11T21-41-00+00-00-10",
-        "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+        "doc_id": "www.marketwatch.com-2026-12-12T19-50-00+00-00-4",
+        "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
         "source": "www.marketwatch.com",
-        "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+        "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
         "confidence": "high",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.9674717783927917,
+        "sentiment_confidence": 0.9544122815132141,
         "summary_label": "negative-financial-sentiment",
-        "macro_score": 8,
+        "macro_score": 7,
         "macro_buckets": [
-          "rates"
+          "policy",
+          "energy"
         ],
         "themes": [
+          "inflation",
           "policy"
         ],
         "scores": {
-          "inflation": 0,
+          "inflation": -2,
           "growth": 0,
           "policy": -2,
           "liquidity": 0,
@@ -111,30 +113,210 @@
     ],
     "bucket_views": [
       {
-        "name": "rates",
-        "label": "neutral news sentiment",
-        "score": 0,
+        "name": "policy",
+        "label": "negative news sentiment",
+        "score": -2,
         "documents": [
           {
-            "doc_id": "www.marketwatch.com-2026-12-11T21-41-00+00-00-10",
-            "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+            "doc_id": "www.marketwatch.com-2026-12-12T19-50-00+00-00-4",
+            "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
             "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+            "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
             "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.9674717783927917,
+            "sentiment_confidence": 0.9544122815132141,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 8,
+            "macro_score": 7,
             "macro_buckets": [
-              "rates"
+              "policy",
+              "energy"
             ],
             "themes": [
+              "inflation",
               "policy"
             ],
             "scores": {
-              "inflation": 0,
+              "inflation": -2,
               "growth": 0,
               "policy": -2,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "energy",
+        "label": "negative news sentiment",
+        "score": -2,
+        "documents": [
+          {
+            "doc_id": "www.marketwatch.com-2026-12-12T19-50-00+00-00-4",
+            "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.9544122815132141,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 7,
+            "macro_buckets": [
+              "policy",
+              "energy"
+            ],
+            "themes": [
+              "inflation",
+              "policy"
+            ],
+            "scores": {
+              "inflation": -2,
+              "growth": 0,
+              "policy": -2,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      }
+    ],
+    "debug_documents": []
+  },
+  {
+    "date": "2026-12-13",
+    "daily_brief": "2026-12-13: 1 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
+    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
+    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
+    "market_checks": [],
+    "feed_sources": [
+      "https://www.investing.com/rss/news_14.rss"
+    ],
+    "market_snapshot": [
+      {
+        "symbol": "SPY",
+        "label": "US equities",
+        "return_1d": 0.25,
+        "return_5d": -3.13,
+        "close": 705.2899780273438
+      },
+      {
+        "symbol": "TLT",
+        "label": "Long-duration Treasuries",
+        "return_1d": 0.28,
+        "return_5d": 1.58,
+        "close": 81.77999877929688
+      },
+      {
+        "symbol": "UUP",
+        "label": "US dollar proxy",
+        "return_1d": -0.33,
+        "return_5d": 0.53,
+        "close": 30.170000076293945
+      },
+      {
+        "symbol": "USO",
+        "label": "Oil proxy",
+        "return_1d": -5.47,
+        "return_5d": -7.01,
+        "close": 128.8699951171875
+      },
+      {
+        "symbol": "HYG",
+        "label": "High yield credit",
+        "return_1d": 0.22,
+        "return_5d": -0.3,
+        "close": 76.12000274658203
+      },
+      {
+        "symbol": "GLD",
+        "label": "Gold",
+        "return_1d": 0.78,
+        "return_5d": -1.76,
+        "close": 340.7900085449219
+      }
+    ],
+    "news_sentiment": {
+      "label": "insufficient_data",
+      "score": -1.0,
+      "display_score": -1.0,
+      "unique_documents": 1,
+      "positive_pct": 0.0,
+      "neutral_pct": 0.0,
+      "negative_pct": 100.0,
+      "average_confidence": 0.961
+    },
+    "market_regime": {
+      "label": "risk_on",
+      "score": 0.5,
+      "signals_used": 4,
+      "signals_available": 4,
+      "contributions": {
+        "SPY": 0.4,
+        "HYG": 0.35,
+        "TLT": -0.15,
+        "GLD": -0.1
+      },
+      "explanation": "Primary market proxies showed a broadly risk-on response.",
+      "data_quality_status": "complete"
+    },
+    "confirmation": {
+      "status": "insufficient_data",
+      "label": "Insufficient data",
+      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
+      "news_label": "insufficient_data",
+      "market_label": "risk_on"
+    },
+    "analyzed_coverage": [
+      {
+        "doc_id": "www.investing.com-2026-12-13T09-05-30+00-00-2",
+        "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+        "confidence": "high",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.9613583087921143,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "energy"
+        ],
+        "themes": [
+          "inflation"
+        ],
+        "scores": {
+          "inflation": -2,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      }
+    ],
+    "bucket_views": [
+      {
+        "name": "energy",
+        "label": "negative news sentiment",
+        "score": -2,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-13T09-05-30+00-00-2",
+            "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.9613583087921143,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "energy"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": -2,
+              "growth": 0,
+              "policy": 0,
               "liquidity": 0,
               "risk": 0
             }
