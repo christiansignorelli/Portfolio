@@ -1,6 +1,34 @@
 [
   {
-    "id": "www.marketwatch.com-2026-12-12T19-50-00+00-00-4",
+    "id": "www.marketwatch.com-2026-12-13T15-56-00+00-00-6",
+    "source": "www.marketwatch.com",
+    "feed_url": "https://www.marketwatch.com/rss/topstories",
+    "published_at": "2026-12-13T15:56:00+00:00",
+    "title": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
+    "body": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+    "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+    "macro_score": 11,
+    "macro_buckets": [
+      "policy",
+      "inflation"
+    ]
+  },
+  {
+    "id": "www.marketwatch.com-2026-12-13T14-00-00+00-00-8",
+    "source": "www.marketwatch.com",
+    "feed_url": "https://www.marketwatch.com/rss/topstories",
+    "published_at": "2026-12-13T14:00:00+00:00",
+    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening.",
+    "body": "Financial markets are flashing several warning signs about the U.S. economy\u2019s resilience.",
+    "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+    "macro_score": 7,
+    "macro_buckets": [
+      "policy",
+      "growth"
+    ]
+  },
+  {
+    "id": "www.marketwatch.com-2026-12-12T19-50-00+00-00-9",
     "source": "www.marketwatch.com",
     "feed_url": "https://www.marketwatch.com/rss/topstories",
     "published_at": "2026-12-12T19:50:00+00:00",
@@ -14,16 +42,31 @@
     ]
   },
   {
-    "id": "www.investing.com-2026-12-13T09-05-30+00-00-2",
+    "id": "www.investing.com-2026-12-14T09-29-40+00-00-3",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-13T09:05:30+00:00",
-    "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
+    "published_at": "2026-12-14T09:29:40+00:00",
+    "title": "European shares open higher on strength in banks,\u00a0autos; Puma falls",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+    "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-banksautos-puma-falls-5084622",
     "macro_score": 6,
     "macro_buckets": [
-      "energy"
+      "liquidity",
+      "fx"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-14T09-29-40+00-00-8",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-14T09:29:40+00:00",
+    "title": "Bank of England set to raise rates again to tackle Iran war inflation risks",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397",
+    "macro_score": 4,
+    "macro_buckets": [
+      "policy",
+      "inflation"
     ]
   }
 ]
