@@ -1,72 +1,57 @@
 [
   {
-    "id": "www.marketwatch.com-2026-12-13T15-56-00+00-00-6",
-    "source": "www.marketwatch.com",
-    "feed_url": "https://www.marketwatch.com/rss/topstories",
-    "published_at": "2026-12-13T15:56:00+00:00",
-    "title": "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
-    "body": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-    "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-    "macro_score": 11,
-    "macro_buckets": [
-      "policy",
-      "inflation"
-    ]
-  },
-  {
-    "id": "www.marketwatch.com-2026-12-13T14-00-00+00-00-8",
-    "source": "www.marketwatch.com",
-    "feed_url": "https://www.marketwatch.com/rss/topstories",
-    "published_at": "2026-12-13T14:00:00+00:00",
-    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening.",
-    "body": "Financial markets are flashing several warning signs about the U.S. economy\u2019s resilience.",
-    "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-    "macro_score": 7,
-    "macro_buckets": [
-      "policy",
-      "growth"
-    ]
-  },
-  {
-    "id": "www.marketwatch.com-2026-12-12T19-50-00+00-00-9",
-    "source": "www.marketwatch.com",
-    "feed_url": "https://www.marketwatch.com/rss/topstories",
-    "published_at": "2026-12-12T19:50:00+00:00",
-    "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-    "body": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-    "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-    "macro_score": 7,
-    "macro_buckets": [
-      "policy",
-      "energy"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-14T09-29-40+00-00-3",
+    "id": "www.investing.com-2026-12-15T15-23-51+00-00-3",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-14T09:29:40+00:00",
-    "title": "European shares open higher on strength in banks,\u00a0autos; Puma falls",
+    "published_at": "2026-12-15T15:23:51+00:00",
+    "title": "European shares retreat, US futures attempt rebound ahead of inflation data",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-banksautos-puma-falls-5084622",
+    "url": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
     "macro_score": 6,
     "macro_buckets": [
-      "liquidity",
+      "inflation",
       "fx"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-14T09-29-40+00-00-8",
+    "id": "www.investing.com-2026-12-15T15-23-51+00-00-5",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-14T09:29:40+00:00",
-    "title": "Bank of England set to raise rates again to tackle Iran war inflation risks",
+    "published_at": "2026-12-15T15:23:51+00:00",
+    "title": "US producer prices ease in November amid lower energy prices",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397",
-    "macro_score": 4,
+    "url": "https://www.investing.com/news/economy-news/us-producer-prices-ease-in-november-amid-lower-energy-prices-5087531",
+    "macro_score": 6,
+    "macro_buckets": [
+      "inflation",
+      "energy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-15T15-23-51+00-00-7",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-15T15:23:51+00:00",
+    "title": "Dollar rises into slew of central bank meetings",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096",
+    "macro_score": 6,
     "macro_buckets": [
       "policy",
-      "inflation"
+      "fx"
+    ]
+  },
+  {
+    "id": "www.marketwatch.com-2026-12-15T14-54-00+00-00-3",
+    "source": "www.marketwatch.com",
+    "feed_url": "https://www.marketwatch.com/rss/topstories",
+    "published_at": "2026-12-15T14:54:00+00:00",
+    "title": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how they did it.",
+    "body": "Tech has made it easy to apply to hundreds of jobs. But it\u2019s a mistake to approach the process as a numbers game, recent hires say. Here\u2019s what they did instead.",
+    "url": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+    "macro_score": 5,
+    "macro_buckets": [
+      "labor"
     ]
   }
 ]
