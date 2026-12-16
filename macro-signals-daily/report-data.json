@@ -1,9 +1,9 @@
 [
   {
-    "date": "2026-12-15",
-    "daily_brief": "2026-12-15: 4 unique articles were analyzed. News sentiment was positive. Top theme: inflation.",
-    "macro_read": "Macro read: Inflation, Policy, Liquidity coverage showed a predominantly positive tone.",
-    "market_confirmation": "News sentiment had a directional bias, but the broader market response was mixed.",
+    "date": "2026-12-16",
+    "daily_brief": "2026-12-16: 7 unique articles were analyzed. News sentiment was neutral. Top theme: policy.",
+    "macro_read": "Macro read: coverage across policy, liquidity, inflation was broadly neutral or mixed.",
+    "market_confirmation": "News sentiment was neutral, while markets showed a clearer directional response.",
     "market_checks": [],
     "feed_sources": [
       "https://www.investing.com/rss/news_14.rss",
@@ -13,141 +13,189 @@
       {
         "symbol": "SPY",
         "label": "US equities",
-        "return_1d": -0.05,
-        "return_5d": -3.77,
-        "close": 697.0700073242188
+        "return_1d": -1.11,
+        "return_5d": -3.29,
+        "close": 697.4299926757812
       },
       {
         "symbol": "TLT",
         "label": "Long-duration Treasuries",
-        "return_1d": -0.33,
-        "return_5d": 2.1,
-        "close": 82.06500244140625
+        "return_1d": 0.68,
+        "return_5d": 2.12,
+        "close": 82.33999633789062
       },
       {
         "symbol": "UUP",
         "label": "US dollar proxy",
-        "return_1d": 0.05,
-        "return_5d": 1.22,
-        "close": 30.315000534057617
+        "return_1d": 0.43,
+        "return_5d": 1.24,
+        "close": 30.299999237060547
       },
       {
         "symbol": "USO",
         "label": "Oil proxy",
-        "return_1d": -0.99,
-        "return_5d": -6.48,
-        "close": 128.28500366210938
+        "return_1d": 0.54,
+        "return_5d": -4.36,
+        "close": 129.57000732421875
       },
       {
         "symbol": "HYG",
         "label": "High yield credit",
-        "return_1d": -0.05,
-        "return_5d": -0.2,
-        "close": 76.05999755859375
+        "return_1d": -0.03,
+        "return_5d": -0.08,
+        "close": 76.0999984741211
       },
       {
         "symbol": "GLD",
         "label": "Gold",
-        "return_1d": 0.94,
-        "return_5d": -1.77,
-        "close": 338.510009765625
+        "return_1d": -1.59,
+        "return_5d": -3.18,
+        "close": 335.3599853515625
       }
     ],
     "news_sentiment": {
-      "label": "positive",
-      "score": 0.25,
-      "display_score": 0.25,
-      "unique_documents": 4,
-      "positive_pct": 50.0,
-      "neutral_pct": 25.0,
-      "negative_pct": 25.0,
-      "average_confidence": 0.654
+      "label": "neutral",
+      "score": 0.14285714285714285,
+      "display_score": 0.14,
+      "unique_documents": 7,
+      "positive_pct": 42.9,
+      "neutral_pct": 28.6,
+      "negative_pct": 28.6,
+      "average_confidence": 0.669
     },
     "market_regime": {
-      "label": "mixed",
-      "score": 0.05,
+      "label": "risk_off",
+      "score": -0.45,
       "signals_used": 4,
       "signals_available": 4,
       "contributions": {
-        "SPY": 0.0,
+        "SPY": -0.4,
         "HYG": 0.0,
-        "TLT": 0.15,
-        "GLD": -0.1
+        "TLT": -0.15,
+        "GLD": 0.1
       },
-      "explanation": "The major market proxies gave a mixed risk signal.",
+      "explanation": "Primary market proxies showed a broadly risk-off response.",
       "data_quality_status": "complete"
     },
     "confirmation": {
-      "status": "unconfirmed",
-      "label": "Unconfirmed",
-      "explanation": "News sentiment had a directional bias, but the broader market response was mixed.",
-      "news_label": "positive",
-      "market_label": "mixed"
+      "status": "market_led",
+      "label": "Market-led",
+      "explanation": "News sentiment was neutral, while markets showed a clearer directional response.",
+      "news_label": "neutral",
+      "market_label": "risk_off"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-3",
-        "title": "European shares retreat, US futures attempt rebound ahead of inflation data",
+        "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-5",
+        "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
+        "url": "https://www.investing.com/news/economy-news/european-shares-slip-as-defence-stocks-drag-eyes-on-ecb-rate-decision-key-data-5089182",
         "confidence": "high",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.9256023168563843,
+        "sentiment_confidence": 0.9333808422088623,
         "summary_label": "negative-financial-sentiment",
-        "macro_score": 6,
-        "macro_buckets": [
-          "inflation",
-          "fx"
-        ],
-        "themes": [
-          "inflation"
-        ],
-        "scores": {
-          "inflation": -2,
-          "growth": 0,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-5",
-        "title": "US producer prices ease in November amid lower energy prices",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/us-producer-prices-ease-in-november-amid-lower-energy-prices-5087531",
-        "confidence": "medium",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.6546300649642944,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 6,
-        "macro_buckets": [
-          "inflation",
-          "energy"
-        ],
-        "themes": [
-          "inflation"
-        ],
-        "scores": {
-          "inflation": 1,
-          "growth": 0,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-7",
-        "title": "Dollar rises into slew of central bank meetings",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096",
-        "confidence": "low",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.34433984756469727,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 6,
+        "macro_score": 8,
         "macro_buckets": [
           "policy",
           "fx"
+        ],
+        "themes": [
+          "policy"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": -2,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-7",
+        "title": "Treasury curve flattens, but economic message remains unclear",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/treasury-curve-flattens-but-economic-message-remains-unclear-5088971",
+        "confidence": "low",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.49787911772727966,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 8,
+        "macro_buckets": [
+          "rates",
+          "growth"
+        ],
+        "themes": [
+          "uncategorized"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.marketwatch.com-2026-12-16T09-23-00+00-00-1",
+        "title": "Did New York Fed President John Williams just tip the central bank\u2019s hand? Goldman Sachs thinks so.",
+        "source": "www.marketwatch.com",
+        "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+        "confidence": "medium",
+        "sentiment_label": "neutral",
+        "sentiment_confidence": 0.6738965511322021,
+        "summary_label": "neutral-financial-sentiment",
+        "macro_score": 7,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "policy",
+          "liquidity"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-9",
+        "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams\u2019 remarks",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
+        "confidence": "medium",
+        "sentiment_label": "neutral",
+        "sentiment_confidence": 0.7080808281898499,
+        "summary_label": "neutral-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "policy"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-2",
+        "title": "Indonesia central bank surprises with rate hike to defend \u2019too cheap\u2019 rupiah",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-again-to-support-rupiah-5089095",
+        "confidence": "low",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.53505939245224,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "policy"
         ],
         "themes": [
           "policy",
@@ -162,17 +210,18 @@
         }
       },
       {
-        "doc_id": "www.marketwatch.com-2026-12-15T14-54-00+00-00-3",
-        "title": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how they did it.",
-        "source": "www.marketwatch.com",
-        "url": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+        "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-6",
+        "title": "Dollar advances against yen and Aussie as rate hikes loom",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739",
         "confidence": "medium",
-        "sentiment_label": "neutral",
-        "sentiment_confidence": 0.6927955746650696,
-        "summary_label": "neutral-financial-sentiment",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.6851347088813782,
+        "summary_label": "positive-financial-sentiment",
         "macro_score": 5,
         "macro_buckets": [
-          "labor"
+          "policy",
+          "fx"
         ],
         "themes": [
           "uncategorized"
@@ -184,33 +233,83 @@
           "liquidity": 0,
           "risk": 0
         }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-4",
+        "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
+        "confidence": "low",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.6492567658424377,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 4,
+        "macro_buckets": [
+          "policy",
+          "inflation"
+        ],
+        "themes": [
+          "inflation"
+        ],
+        "scores": {
+          "inflation": -1,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
       }
     ],
     "bucket_views": [
       {
-        "name": "inflation",
+        "name": "policy",
         "label": "negative news sentiment",
         "score": -1,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-3",
-            "title": "European shares retreat, US futures attempt rebound ahead of inflation data",
+            "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-5",
+            "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
+            "url": "https://www.investing.com/news/economy-news/european-shares-slip-as-defence-stocks-drag-eyes-on-ecb-rate-decision-key-data-5089182",
             "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.9256023168563843,
+            "sentiment_confidence": 0.9333808422088623,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 6,
+            "macro_score": 8,
             "macro_buckets": [
-              "inflation",
+              "policy",
               "fx"
             ],
             "themes": [
-              "inflation"
+              "policy"
             ],
             "scores": {
-              "inflation": -2,
+              "inflation": 0,
+              "growth": 0,
+              "policy": -2,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.marketwatch.com-2026-12-16T09-23-00+00-00-1",
+            "title": "Did New York Fed President John Williams just tip the central bank\u2019s hand? Goldman Sachs thinks so.",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+            "confidence": "medium",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.6738965511322021,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 7,
+            "macro_buckets": [
+              "policy"
+            ],
+            "themes": [
+              "policy",
+              "liquidity"
+            ],
+            "scores": {
+              "inflation": 0,
               "growth": 0,
               "policy": 0,
               "liquidity": 0,
@@ -218,82 +317,17 @@
             }
           },
           {
-            "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-5",
-            "title": "US producer prices ease in November amid lower energy prices",
+            "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-2",
+            "title": "Indonesia central bank surprises with rate hike to defend \u2019too cheap\u2019 rupiah",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/us-producer-prices-ease-in-november-amid-lower-energy-prices-5087531",
-            "confidence": "medium",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.6546300649642944,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "inflation",
-              "energy"
-            ],
-            "themes": [
-              "inflation"
-            ],
-            "scores": {
-              "inflation": 1,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "energy",
-        "label": "negative news sentiment",
-        "score": -1,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-5",
-            "title": "US producer prices ease in November amid lower energy prices",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/us-producer-prices-ease-in-november-amid-lower-energy-prices-5087531",
-            "confidence": "medium",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.6546300649642944,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "inflation",
-              "energy"
-            ],
-            "themes": [
-              "inflation"
-            ],
-            "scores": {
-              "inflation": 1,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "policy",
-        "label": "positive news sentiment",
-        "score": 1,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-7",
-            "title": "Dollar rises into slew of central bank meetings",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096",
+            "url": "https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-again-to-support-rupiah-5089095",
             "confidence": "low",
             "sentiment_label": "positive",
-            "sentiment_confidence": 0.34433984756469727,
+            "sentiment_confidence": 0.53505939245224,
             "summary_label": "positive-financial-sentiment",
             "macro_score": 6,
             "macro_buckets": [
-              "policy",
-              "fx"
+              "policy"
             ],
             "themes": [
               "policy",
@@ -304,6 +338,38 @@
               "growth": 0,
               "policy": 1,
               "liquidity": 1,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "inflation",
+        "label": "negative news sentiment",
+        "score": -1,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-4",
+            "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
+            "confidence": "low",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.6492567658424377,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 4,
+            "macro_buckets": [
+              "policy",
+              "inflation"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": -1,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
               "risk": 0
             }
           }
@@ -315,53 +381,84 @@
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-3",
-            "title": "European shares retreat, US futures attempt rebound ahead of inflation data",
+            "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-5",
+            "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
+            "url": "https://www.investing.com/news/economy-news/european-shares-slip-as-defence-stocks-drag-eyes-on-ecb-rate-decision-key-data-5089182",
             "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.9256023168563843,
+            "sentiment_confidence": 0.9333808422088623,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 6,
+            "macro_score": 8,
             "macro_buckets": [
-              "inflation",
+              "policy",
               "fx"
             ],
             "themes": [
-              "inflation"
+              "policy"
             ],
             "scores": {
-              "inflation": -2,
+              "inflation": 0,
               "growth": 0,
-              "policy": 0,
+              "policy": -2,
               "liquidity": 0,
               "risk": 0
             }
           },
           {
-            "doc_id": "www.investing.com-2026-12-15T15-23-51+00-00-7",
-            "title": "Dollar rises into slew of central bank meetings",
+            "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-6",
+            "title": "Dollar advances against yen and Aussie as rate hikes loom",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096",
-            "confidence": "low",
+            "url": "https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739",
+            "confidence": "medium",
             "sentiment_label": "positive",
-            "sentiment_confidence": 0.34433984756469727,
+            "sentiment_confidence": 0.6851347088813782,
             "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
+            "macro_score": 5,
             "macro_buckets": [
               "policy",
               "fx"
             ],
             "themes": [
-              "policy",
-              "liquidity"
+              "uncategorized"
             ],
             "scores": {
               "inflation": 0,
               "growth": 0,
-              "policy": 1,
-              "liquidity": 1,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "rates",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-16T09-30-49+00-00-7",
+            "title": "Treasury curve flattens, but economic message remains unclear",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/treasury-curve-flattens-but-economic-message-remains-unclear-5088971",
+            "confidence": "low",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.49787911772727966,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 8,
+            "macro_buckets": [
+              "rates",
+              "growth"
+            ],
+            "themes": [
+              "uncategorized"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
               "risk": 0
             }
           }
