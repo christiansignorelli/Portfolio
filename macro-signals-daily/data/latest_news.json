@@ -1,97 +1,42 @@
 [
   {
-    "id": "www.investing.com-2026-12-16T09-30-49+00-00-5",
+    "id": "www.investing.com-2026-12-17T01-47-19+00-00-7",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-16T09:30:49+00:00",
-    "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
+    "published_at": "2026-12-17T01:47:19+00:00",
+    "title": "ECB to hike rates again as investors look ahead to 2027",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/european-shares-slip-as-defence-stocks-drag-eyes-on-ecb-rate-decision-key-data-5089182",
-    "macro_score": 8,
-    "macro_buckets": [
-      "policy",
-      "fx"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-16T09-30-49+00-00-7",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-16T09:30:49+00:00",
-    "title": "Treasury curve flattens, but economic message remains unclear",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/treasury-curve-flattens-but-economic-message-remains-unclear-5088971",
-    "macro_score": 8,
-    "macro_buckets": [
-      "rates",
-      "growth"
-    ]
-  },
-  {
-    "id": "www.marketwatch.com-2026-12-16T09-23-00+00-00-1",
-    "source": "www.marketwatch.com",
-    "feed_url": "https://www.marketwatch.com/rss/topstories",
-    "published_at": "2026-12-16T09:23:00+00:00",
-    "title": "Did New York Fed President John Williams just tip the central bank\u2019s hand? Goldman Sachs thinks so.",
-    "body": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank\u2019s own members projected two or possibly three more increases next year.",
-    "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-    "macro_score": 7,
-    "macro_buckets": [
-      "policy"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-16T09-30-49+00-00-2",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-16T09:30:49+00:00",
-    "title": "Indonesia central bank surprises with rate hike to defend \u2019too cheap\u2019 rupiah",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-again-to-support-rupiah-5089095",
+    "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
     "macro_score": 6,
     "macro_buckets": [
       "policy"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-16T09-30-49+00-00-9",
+    "id": "www.investing.com-2026-12-17T01-47-19+00-00-1",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-16T09:30:49+00:00",
-    "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams\u2019 remarks",
+    "published_at": "2026-12-17T01:47:19+00:00",
+    "title": "Australia unemployment dips in November, market still seeks rate cuts",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
-    "macro_score": 6,
-    "macro_buckets": [
-      "policy"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-16T09-30-49+00-00-6",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-16T09:30:49+00:00",
-    "title": "Dollar advances against yen and Aussie as rate hikes loom",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739",
+    "url": "https://www.investing.com/news/economy-news/australia-unemployment-dips-in-november-market-still-seeks-rate-cuts-5091407",
     "macro_score": 5,
     "macro_buckets": [
       "policy",
-      "fx"
+      "labor"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-16T09-30-49+00-00-4",
+    "id": "www.investing.com-2026-12-17T01-47-19+00-00-8",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-16T09:30:49+00:00",
-    "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+    "published_at": "2026-12-17T01:47:19+00:00",
+    "title": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
+    "url": "https://www.investing.com/news/economy-news/exclusiveopenai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say-5090475",
     "macro_score": 4,
     "macro_buckets": [
-      "policy",
-      "inflation"
+      "liquidity"
     ]
   }
 ]
