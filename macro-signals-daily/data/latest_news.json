@@ -1,55 +1,30 @@
 [
   {
-    "id": "www.investing.com-2026-12-18T00-29-58+00-00-9",
+    "id": "www.investing.com-2026-12-19T00-25-53+00-00-9",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-18T00:29:58+00:00",
-    "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+    "published_at": "2026-12-19T00:25:53+00:00",
+    "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
-    "macro_score": 8,
+    "url": "https://www.investing.com/news/economy-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023-5093988",
+    "macro_score": 9,
     "macro_buckets": [
       "policy",
       "fx"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-18T00-29-58+00-00-8",
+    "id": "www.investing.com-2026-12-19T00-25-53+00-00-4",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-18T00:29:58+00:00",
-    "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+    "published_at": "2026-12-19T00:25:53+00:00",
+    "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
-    "macro_score": 7,
+    "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
+    "macro_score": 8,
     "macro_buckets": [
-      "policy"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-18T00-29-58+00-00-10",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-18T00:29:58+00:00",
-    "title": "Trump \u2019disappointed so far\u2019 with Fed\u2019s Warsh, says rate cuts could help pay down debt",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt-5093430",
-    "macro_score": 6,
-    "macro_buckets": [
-      "policy"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-18T00-29-58+00-00-7",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-18T00:29:58+00:00",
-    "title": "Behind China\u2019s renewed push to turn geopolitical turmoil into yuan gains",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
-    "macro_score": 5,
-    "macro_buckets": [
-      "energy"
+      "policy",
+      "fx"
     ]
   }
 ]
