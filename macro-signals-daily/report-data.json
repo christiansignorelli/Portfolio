@@ -1,1 +1,104 @@
-[]
+[
+  {
+    "date": "2026-12-21",
+    "daily_brief": "2026-12-21: 1 unique articles were analyzed. Top theme: uncategorized. There was not enough coverage for a reliable daily sentiment read.",
+    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
+    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
+    "market_checks": [],
+    "feed_sources": [
+      "https://www.investing.com/rss/news_14.rss"
+    ],
+    "market_snapshot": [],
+    "news_sentiment": {
+      "label": "insufficient_data",
+      "score": -1.0,
+      "display_score": -1.0,
+      "unique_documents": 1,
+      "positive_pct": 0.0,
+      "neutral_pct": 0.0,
+      "negative_pct": 100.0,
+      "average_confidence": 0.898
+    },
+    "market_regime": {
+      "label": "insufficient_data",
+      "score": 0.0,
+      "signals_used": 0,
+      "signals_available": 0,
+      "contributions": {
+        "SPY": null,
+        "HYG": null,
+        "TLT": null,
+        "GLD": null
+      },
+      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
+      "data_quality_status": "missing_market_data"
+    },
+    "confirmation": {
+      "status": "insufficient_data",
+      "label": "Insufficient data",
+      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
+      "news_label": "insufficient_data",
+      "market_label": "insufficient_data"
+    },
+    "analyzed_coverage": [
+      {
+        "doc_id": "www.investing.com-2026-12-21T00-23-40+00-00-9",
+        "title": "Saudi gas facility hit as escalating Houthi attacks threaten Gulf energy trade",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
+        "confidence": "high",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.8983291983604431,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 4,
+        "macro_buckets": [
+          "energy"
+        ],
+        "themes": [
+          "uncategorized"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      }
+    ],
+    "bucket_views": [
+      {
+        "name": "energy",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-21T00-23-40+00-00-9",
+            "title": "Saudi gas facility hit as escalating Houthi attacks threaten Gulf energy trade",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.8983291983604431,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 4,
+            "macro_buckets": [
+              "energy"
+            ],
+            "themes": [
+              "uncategorized"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      }
+    ],
+    "debug_documents": []
+  }
+]

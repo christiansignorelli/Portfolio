@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "www.investing.com-2026-12-21T00-23-40+00-00-9",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-21T00:23:40+00:00",
+    "title": "Saudi gas facility hit as escalating Houthi attacks threaten Gulf energy trade",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
+    "macro_score": 4,
+    "macro_buckets": [
+      "energy"
+    ]
+  }
+]
