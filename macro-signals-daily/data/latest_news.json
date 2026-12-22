@@ -1,15 +1,69 @@
 [
   {
-    "id": "www.investing.com-2026-12-21T00-23-40+00-00-9",
+    "id": "www.investing.com-2026-12-22T02-40-45+00-00-4",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-21T00:23:40+00:00",
-    "title": "Saudi gas facility hit as escalating Houthi attacks threaten Gulf energy trade",
+    "published_at": "2026-12-22T02:40:45+00:00",
+    "title": "Dollar holds ground ahead of key US inflation reading",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
+    "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+    "macro_score": 6,
+    "macro_buckets": [
+      "inflation",
+      "fx"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-22T02-40-45+00-00-5",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-22T02:40:45+00:00",
+    "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+    "macro_score": 6,
+    "macro_buckets": [
+      "inflation",
+      "energy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-22T02-40-45+00-00-6",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-22T02:40:45+00:00",
+    "title": "Fate of Fed\u2019s rate-projection chart uncertain as Warsh retools public communications",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/fate-of-feds-rateprojection-chart-uncertain-as-warsh-retools-public-communications-5097795",
+    "macro_score": 5,
+    "macro_buckets": [
+      "policy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-22T02-40-45+00-00-1",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-22T02:40:45+00:00",
+    "title": "South Korea upgrades 2027 growth outlook as AI chip demand surges",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
     "macro_score": 4,
     "macro_buckets": [
-      "energy"
+      "growth"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-22T02-40-45+00-00-2",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-22T02:40:45+00:00",
+    "title": "South Korea sees stronger economic growth next year, aims to target inequality",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/south-korea-sees-stronger-economic-growth-next-year-aims-to-target-inequality-5099299",
+    "macro_score": 4,
+    "macro_buckets": [
+      "growth"
     ]
   }
 ]

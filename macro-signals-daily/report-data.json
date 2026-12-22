@@ -1,61 +1,155 @@
 [
   {
-    "date": "2026-12-21",
-    "daily_brief": "2026-12-21: 1 unique articles were analyzed. Top theme: uncategorized. There was not enough coverage for a reliable daily sentiment read.",
-    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
-    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
+    "date": "2026-12-22",
+    "daily_brief": "2026-12-22: 5 unique articles were analyzed. News sentiment was positive. Top theme: inflation.",
+    "macro_read": "Macro read: Inflation, Growth, Risk coverage showed a predominantly positive tone.",
+    "market_confirmation": "News sentiment and the market\u2019s risk response moved in the same direction.",
     "market_checks": [],
     "feed_sources": [
       "https://www.investing.com/rss/news_14.rss"
     ],
-    "market_snapshot": [],
+    "market_snapshot": [
+      {
+        "symbol": "SPY",
+        "label": "US equities",
+        "return_1d": 0.56,
+        "return_5d": 4.88,
+        "close": 731.47998046875
+      },
+      {
+        "symbol": "TLT",
+        "label": "Long-duration Treasuries",
+        "return_1d": -0.45,
+        "return_5d": -2.87,
+        "close": 79.9800033569336
+      },
+      {
+        "symbol": "UUP",
+        "label": "US dollar proxy",
+        "return_1d": -2.62,
+        "return_5d": -2.01,
+        "close": 29.690000534057617
+      },
+      {
+        "symbol": "USO",
+        "label": "Oil proxy",
+        "return_1d": 0.97,
+        "return_5d": 6.46,
+        "close": 137.94000244140625
+      },
+      {
+        "symbol": "HYG",
+        "label": "High yield credit",
+        "return_1d": 0.16,
+        "return_5d": 0.08,
+        "close": 76.16000366210938
+      },
+      {
+        "symbol": "GLD",
+        "label": "Gold",
+        "return_1d": -0.81,
+        "return_5d": -1.21,
+        "close": 331.2900085449219
+      }
+    ],
     "news_sentiment": {
-      "label": "insufficient_data",
-      "score": -1.0,
-      "display_score": -1.0,
-      "unique_documents": 1,
-      "positive_pct": 0.0,
-      "neutral_pct": 0.0,
-      "negative_pct": 100.0,
-      "average_confidence": 0.898
+      "label": "positive",
+      "score": 0.4,
+      "display_score": 0.4,
+      "unique_documents": 5,
+      "positive_pct": 60.0,
+      "neutral_pct": 20.0,
+      "negative_pct": 20.0,
+      "average_confidence": 0.702
     },
     "market_regime": {
-      "label": "insufficient_data",
-      "score": 0.0,
-      "signals_used": 0,
-      "signals_available": 0,
+      "label": "risk_on",
+      "score": 0.65,
+      "signals_used": 4,
+      "signals_available": 4,
       "contributions": {
-        "SPY": null,
-        "HYG": null,
-        "TLT": null,
-        "GLD": null
+        "SPY": 0.4,
+        "HYG": 0.0,
+        "TLT": 0.15,
+        "GLD": 0.1
       },
-      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
-      "data_quality_status": "missing_market_data"
+      "explanation": "Primary market proxies showed a broadly risk-on response.",
+      "data_quality_status": "complete"
     },
     "confirmation": {
-      "status": "insufficient_data",
-      "label": "Insufficient data",
-      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
-      "news_label": "insufficient_data",
-      "market_label": "insufficient_data"
+      "status": "confirmed",
+      "label": "Confirmed",
+      "explanation": "News sentiment and the market\u2019s risk response moved in the same direction.",
+      "news_label": "positive",
+      "market_label": "risk_on"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-21T00-23-40+00-00-9",
-        "title": "Saudi gas facility hit as escalating Houthi attacks threaten Gulf energy trade",
+        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-5",
+        "title": "Wall Street and oil gain as investors eye AI, inflation risks",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
-        "confidence": "high",
+        "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+        "confidence": "low",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.8983291983604431,
+        "sentiment_confidence": 0.6089742183685303,
         "summary_label": "negative-financial-sentiment",
-        "macro_score": 4,
+        "macro_score": 6,
         "macro_buckets": [
+          "inflation",
           "energy"
         ],
         "themes": [
-          "uncategorized"
+          "inflation",
+          "risk"
+        ],
+        "scores": {
+          "inflation": -1,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": -1
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-4",
+        "title": "Dollar holds ground ahead of key US inflation reading",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+        "confidence": "low",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.562748908996582,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "inflation",
+          "fx"
+        ],
+        "themes": [
+          "inflation"
+        ],
+        "scores": {
+          "inflation": 1,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-6",
+        "title": "Fate of Fed\u2019s rate-projection chart uncertain as Warsh retools public communications",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/fate-of-feds-rateprojection-chart-uncertain-as-warsh-retools-public-communications-5097795",
+        "confidence": "low",
+        "sentiment_label": "neutral",
+        "sentiment_confidence": 0.544798731803894,
+        "summary_label": "neutral-financial-sentiment",
+        "macro_score": 5,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "policy"
         ],
         "scores": {
           "inflation": 0,
@@ -64,36 +158,231 @@
           "liquidity": 0,
           "risk": 0
         }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-1",
+        "title": "South Korea upgrades 2027 growth outlook as AI chip demand surges",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
+        "confidence": "high",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.9423603415489197,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 4,
+        "macro_buckets": [
+          "growth"
+        ],
+        "themes": [
+          "growth"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 2,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-2",
+        "title": "South Korea sees stronger economic growth next year, aims to target inequality",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/south-korea-sees-stronger-economic-growth-next-year-aims-to-target-inequality-5099299",
+        "confidence": "high",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.8532460331916809,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 4,
+        "macro_buckets": [
+          "growth"
+        ],
+        "themes": [
+          "growth"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 2,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
       }
     ],
     "bucket_views": [
+      {
+        "name": "growth",
+        "label": "positive news sentiment",
+        "score": 4,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-1",
+            "title": "South Korea upgrades 2027 growth outlook as AI chip demand surges",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
+            "confidence": "high",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.9423603415489197,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 4,
+            "macro_buckets": [
+              "growth"
+            ],
+            "themes": [
+              "growth"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 2,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-2",
+            "title": "South Korea sees stronger economic growth next year, aims to target inequality",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/south-korea-sees-stronger-economic-growth-next-year-aims-to-target-inequality-5099299",
+            "confidence": "high",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.8532460331916809,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 4,
+            "macro_buckets": [
+              "growth"
+            ],
+            "themes": [
+              "growth"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 2,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "fx",
+        "label": "negative news sentiment",
+        "score": -1,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-4",
+            "title": "Dollar holds ground ahead of key US inflation reading",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+            "confidence": "low",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.562748908996582,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "inflation",
+              "fx"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": 1,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "inflation",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-5",
+            "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+            "confidence": "low",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.6089742183685303,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "inflation",
+              "energy"
+            ],
+            "themes": [
+              "inflation",
+              "risk"
+            ],
+            "scores": {
+              "inflation": -1,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": -1
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-4",
+            "title": "Dollar holds ground ahead of key US inflation reading",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+            "confidence": "low",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.562748908996582,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "inflation",
+              "fx"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": 1,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
       {
         "name": "energy",
         "label": "neutral news sentiment",
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-21T00-23-40+00-00-9",
-            "title": "Saudi gas facility hit as escalating Houthi attacks threaten Gulf energy trade",
+            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-5",
+            "title": "Wall Street and oil gain as investors eye AI, inflation risks",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
-            "confidence": "high",
+            "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+            "confidence": "low",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.8983291983604431,
+            "sentiment_confidence": 0.6089742183685303,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 4,
+            "macro_score": 6,
             "macro_buckets": [
+              "inflation",
               "energy"
             ],
             "themes": [
-              "uncategorized"
+              "inflation",
+              "risk"
             ],
             "scores": {
-              "inflation": 0,
+              "inflation": -1,
               "growth": 0,
               "policy": 0,
               "liquidity": 0,
-              "risk": 0
+              "risk": -1
             }
           }
         ]
