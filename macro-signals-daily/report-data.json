@@ -1,9 +1,9 @@
 [
   {
-    "date": "2026-12-22",
-    "daily_brief": "2026-12-22: 5 unique articles were analyzed. News sentiment was positive. Top theme: inflation.",
-    "macro_read": "Macro read: Inflation, Growth, Risk coverage showed a predominantly positive tone.",
-    "market_confirmation": "News sentiment and the market\u2019s risk response moved in the same direction.",
+    "date": "2026-12-23",
+    "daily_brief": "2026-12-23: 3 unique articles were analyzed. News sentiment was negative. Top theme: inflation.",
+    "macro_read": "Macro read: Inflation, Policy coverage showed a predominantly negative tone.",
+    "market_confirmation": "News sentiment and the market reaction diverged. The market may have been responding to other catalysts or information already priced in.",
     "market_checks": [],
     "feed_sources": [
       "https://www.investing.com/rss/news_14.rss"
@@ -53,14 +53,14 @@
       }
     ],
     "news_sentiment": {
-      "label": "positive",
-      "score": 0.4,
-      "display_score": 0.4,
-      "unique_documents": 5,
-      "positive_pct": 60.0,
-      "neutral_pct": 20.0,
-      "negative_pct": 20.0,
-      "average_confidence": 0.702
+      "label": "negative",
+      "score": -0.6666666666666666,
+      "display_score": -0.67,
+      "unique_documents": 3,
+      "positive_pct": 0.0,
+      "neutral_pct": 33.3,
+      "negative_pct": 66.7,
+      "average_confidence": 0.82
     },
     "market_regime": {
       "label": "risk_on",
@@ -77,49 +77,23 @@
       "data_quality_status": "complete"
     },
     "confirmation": {
-      "status": "confirmed",
-      "label": "Confirmed",
-      "explanation": "News sentiment and the market\u2019s risk response moved in the same direction.",
-      "news_label": "positive",
+      "status": "divergent",
+      "label": "Divergent",
+      "explanation": "News sentiment and the market reaction diverged. The market may have been responding to other catalysts or information already priced in.",
+      "news_label": "negative",
       "market_label": "risk_on"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-5",
-        "title": "Wall Street and oil gain as investors eye AI, inflation risks",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
-        "confidence": "low",
-        "sentiment_label": "negative",
-        "sentiment_confidence": 0.6089742183685303,
-        "summary_label": "negative-financial-sentiment",
-        "macro_score": 6,
-        "macro_buckets": [
-          "inflation",
-          "energy"
-        ],
-        "themes": [
-          "inflation",
-          "risk"
-        ],
-        "scores": {
-          "inflation": -1,
-          "growth": 0,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": -1
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-4",
-        "title": "Dollar holds ground ahead of key US inflation reading",
+        "doc_id": "www.investing.com-2026-12-23T01-19-34+00-00-9",
+        "title": "Dollar slips ahead of PCE inflation data",
         "source": "www.investing.com",
         "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
-        "confidence": "low",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.562748908996582,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 6,
+        "confidence": "high",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.8591822385787964,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 7,
         "macro_buckets": [
           "inflation",
           "fx"
@@ -128,7 +102,7 @@
           "inflation"
         ],
         "scores": {
-          "inflation": 1,
+          "inflation": -2,
           "growth": 0,
           "policy": 0,
           "liquidity": 0,
@@ -136,15 +110,40 @@
         }
       },
       {
-        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-6",
-        "title": "Fate of Fed\u2019s rate-projection chart uncertain as Warsh retools public communications",
+        "doc_id": "www.investing.com-2026-12-23T01-19-34+00-00-6",
+        "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/fate-of-feds-rateprojection-chart-uncertain-as-warsh-retools-public-communications-5097795",
-        "confidence": "low",
+        "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+        "confidence": "high",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.9333478808403015,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 6,
+        "macro_buckets": [
+          "inflation",
+          "energy"
+        ],
+        "themes": [
+          "inflation"
+        ],
+        "scores": {
+          "inflation": -2,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-23T01-19-34+00-00-2",
+        "title": "BOJ board agreed to keep hiking rates, October minutes show",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
+        "confidence": "medium",
         "sentiment_label": "neutral",
-        "sentiment_confidence": 0.544798731803894,
+        "sentiment_confidence": 0.668313205242157,
         "summary_label": "neutral-financial-sentiment",
-        "macro_score": 5,
+        "macro_score": 6,
         "macro_buckets": [
           "policy"
         ],
@@ -154,54 +153,6 @@
         "scores": {
           "inflation": 0,
           "growth": 0,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-1",
-        "title": "South Korea upgrades 2027 growth outlook as AI chip demand surges",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
-        "confidence": "high",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.9423603415489197,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 4,
-        "macro_buckets": [
-          "growth"
-        ],
-        "themes": [
-          "growth"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 2,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-2",
-        "title": "South Korea sees stronger economic growth next year, aims to target inequality",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/south-korea-sees-stronger-economic-growth-next-year-aims-to-target-inequality-5099299",
-        "confidence": "high",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.8532460331916809,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 4,
-        "macro_buckets": [
-          "growth"
-        ],
-        "themes": [
-          "growth"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 2,
           "policy": 0,
           "liquidity": 0,
           "risk": 0
@@ -210,75 +161,20 @@
     ],
     "bucket_views": [
       {
-        "name": "growth",
-        "label": "positive news sentiment",
-        "score": 4,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-1",
-            "title": "South Korea upgrades 2027 growth outlook as AI chip demand surges",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
-            "confidence": "high",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.9423603415489197,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 4,
-            "macro_buckets": [
-              "growth"
-            ],
-            "themes": [
-              "growth"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 2,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-2",
-            "title": "South Korea sees stronger economic growth next year, aims to target inequality",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/south-korea-sees-stronger-economic-growth-next-year-aims-to-target-inequality-5099299",
-            "confidence": "high",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.8532460331916809,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 4,
-            "macro_buckets": [
-              "growth"
-            ],
-            "themes": [
-              "growth"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 2,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "fx",
+        "name": "inflation",
         "label": "negative news sentiment",
-        "score": -1,
+        "score": -4,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-4",
-            "title": "Dollar holds ground ahead of key US inflation reading",
+            "doc_id": "www.investing.com-2026-12-23T01-19-34+00-00-9",
+            "title": "Dollar slips ahead of PCE inflation data",
             "source": "www.investing.com",
             "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
-            "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.562748908996582,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.8591822385787964,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 7,
             "macro_buckets": [
               "inflation",
               "fx"
@@ -287,28 +183,21 @@
               "inflation"
             ],
             "scores": {
-              "inflation": 1,
+              "inflation": -2,
               "growth": 0,
               "policy": 0,
               "liquidity": 0,
               "risk": 0
             }
-          }
-        ]
-      },
-      {
-        "name": "inflation",
-        "label": "neutral news sentiment",
-        "score": 0,
-        "documents": [
+          },
           {
-            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-5",
-            "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+            "doc_id": "www.investing.com-2026-12-23T01-19-34+00-00-6",
+            "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
-            "confidence": "low",
+            "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+            "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.6089742183685303,
+            "sentiment_confidence": 0.9333478808403015,
             "summary_label": "negative-financial-sentiment",
             "macro_score": 6,
             "macro_buckets": [
@@ -316,36 +205,10 @@
               "energy"
             ],
             "themes": [
-              "inflation",
-              "risk"
-            ],
-            "scores": {
-              "inflation": -1,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": -1
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-4",
-            "title": "Dollar holds ground ahead of key US inflation reading",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
-            "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.562748908996582,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "inflation",
-              "fx"
-            ],
-            "themes": [
               "inflation"
             ],
             "scores": {
-              "inflation": 1,
+              "inflation": -2,
               "growth": 0,
               "policy": 0,
               "liquidity": 0,
@@ -356,17 +219,17 @@
       },
       {
         "name": "energy",
-        "label": "neutral news sentiment",
-        "score": 0,
+        "label": "negative news sentiment",
+        "score": -4,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-22T02-40-45+00-00-5",
-            "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+            "doc_id": "www.investing.com-2026-12-23T01-19-34+00-00-6",
+            "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
-            "confidence": "low",
+            "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+            "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.6089742183685303,
+            "sentiment_confidence": 0.9333478808403015,
             "summary_label": "negative-financial-sentiment",
             "macro_score": 6,
             "macro_buckets": [
@@ -374,15 +237,77 @@
               "energy"
             ],
             "themes": [
-              "inflation",
-              "risk"
+              "inflation"
             ],
             "scores": {
-              "inflation": -1,
+              "inflation": -2,
               "growth": 0,
               "policy": 0,
               "liquidity": 0,
-              "risk": -1
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "fx",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-23T01-19-34+00-00-9",
+            "title": "Dollar slips ahead of PCE inflation data",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.8591822385787964,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 7,
+            "macro_buckets": [
+              "inflation",
+              "fx"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": -2,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "policy",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-23T01-19-34+00-00-2",
+            "title": "BOJ board agreed to keep hiking rates, October minutes show",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
+            "confidence": "medium",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.668313205242157,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "policy"
+            ],
+            "themes": [
+              "policy"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
             }
           }
         ]
