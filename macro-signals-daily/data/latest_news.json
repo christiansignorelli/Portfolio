@@ -1,39 +1,40 @@
 [
   {
-    "id": "www.investing.com-2026-12-23T01-19-34+00-00-9",
+    "id": "www.investing.com-2026-12-24T01-24-46+00-00-6",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-23T01:19:34+00:00",
-    "title": "Dollar slips ahead of PCE inflation data",
+    "published_at": "2026-12-24T01:24:46+00:00",
+    "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+    "url": "https://www.investing.com/news/economy-news/traders-bet-on-further-fed-rate-hikes-in-2027-5102429",
+    "macro_score": 11,
+    "macro_buckets": [
+      "policy",
+      "inflation"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-24T01-24-46+00-00-4",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-24T01:24:46+00:00",
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
     "macro_score": 7,
     "macro_buckets": [
       "inflation",
-      "fx"
+      "energy"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-23T01-19-34+00-00-2",
+    "id": "www.investing.com-2026-12-24T01-24-46+00-00-7",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-23T01:19:34+00:00",
-    "title": "BOJ board agreed to keep hiking rates, October minutes show",
+    "published_at": "2026-12-24T01:24:46+00:00",
+    "title": "Wall Street gains, oil dips after US inflation report",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
-    "macro_score": 6,
-    "macro_buckets": [
-      "policy"
-    ]
-  },
-  {
-    "id": "www.investing.com-2026-12-23T01-19-34+00-00-6",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-23T01:19:34+00:00",
-    "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+    "url": "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
     "macro_score": 6,
     "macro_buckets": [
       "inflation",
