@@ -1,1 +1,217 @@
-[]
+[
+  {
+    "date": "2026-12-28",
+    "daily_brief": "2026-12-28: 1 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
+    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
+    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
+    "market_checks": [],
+    "feed_sources": [
+      "https://www.investing.com/rss/news_14.rss"
+    ],
+    "market_snapshot": [
+      {
+        "symbol": "SPY",
+        "label": "US equities",
+        "return_1d": 0.79,
+        "return_5d": 2.93,
+        "close": 740.22998046875
+      },
+      {
+        "symbol": "TLT",
+        "label": "Long-duration Treasuries",
+        "return_1d": -0.28,
+        "return_5d": -1.13,
+        "close": 79.66999816894531
+      },
+      {
+        "symbol": "UUP",
+        "label": "US dollar proxy",
+        "return_1d": -0.24,
+        "return_5d": -2.18,
+        "close": 29.68000030517578
+      },
+      {
+        "symbol": "USO",
+        "label": "Oil proxy",
+        "return_1d": -1.05,
+        "return_5d": 0.0,
+        "close": 136.02000427246094
+      },
+      {
+        "symbol": "HYG",
+        "label": "High yield credit",
+        "return_1d": 0.22,
+        "return_5d": 0.14,
+        "close": 76.37000274658203
+      },
+      {
+        "symbol": "GLD",
+        "label": "Gold",
+        "return_1d": 0.34,
+        "return_5d": -1.99,
+        "close": 332.44000244140625
+      }
+    ],
+    "news_sentiment": {
+      "label": "insufficient_data",
+      "score": 0.0,
+      "display_score": 0.0,
+      "unique_documents": 1,
+      "positive_pct": 0.0,
+      "neutral_pct": 100.0,
+      "negative_pct": 0.0,
+      "average_confidence": 0.625
+    },
+    "market_regime": {
+      "label": "risk_on",
+      "score": 0.8,
+      "signals_used": 4,
+      "signals_available": 4,
+      "contributions": {
+        "SPY": 0.4,
+        "HYG": 0.35,
+        "TLT": 0.15,
+        "GLD": -0.1
+      },
+      "explanation": "Primary market proxies showed a broadly risk-on response.",
+      "data_quality_status": "complete"
+    },
+    "confirmation": {
+      "status": "insufficient_data",
+      "label": "Insufficient data",
+      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
+      "news_label": "insufficient_data",
+      "market_label": "risk_on"
+    },
+    "analyzed_coverage": [
+      {
+        "doc_id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
+        "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+        "confidence": "low",
+        "sentiment_label": "neutral",
+        "sentiment_confidence": 0.6252014636993408,
+        "summary_label": "neutral-financial-sentiment",
+        "macro_score": 9,
+        "macro_buckets": [
+          "policy",
+          "inflation",
+          "fx"
+        ],
+        "themes": [
+          "inflation"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      }
+    ],
+    "bucket_views": [
+      {
+        "name": "policy",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
+            "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+            "confidence": "low",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.6252014636993408,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 9,
+            "macro_buckets": [
+              "policy",
+              "inflation",
+              "fx"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "inflation",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
+            "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+            "confidence": "low",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.6252014636993408,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 9,
+            "macro_buckets": [
+              "policy",
+              "inflation",
+              "fx"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "fx",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
+            "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+            "confidence": "low",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.6252014636993408,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 9,
+            "macro_buckets": [
+              "policy",
+              "inflation",
+              "fx"
+            ],
+            "themes": [
+              "inflation"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      }
+    ],
+    "debug_documents": []
+  }
+]

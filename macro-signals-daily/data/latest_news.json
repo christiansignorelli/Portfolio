@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-28T01:00:07+00:00",
+    "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+    "macro_score": 9,
+    "macro_buckets": [
+      "policy",
+      "inflation",
+      "fx"
+    ]
+  }
+]
