@@ -1,17 +1,43 @@
 [
   {
-    "id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
+    "id": "www.marketwatch.com-2026-12-28T20-55-00+00-00-6",
+    "source": "www.marketwatch.com",
+    "feed_url": "https://www.marketwatch.com/rss/topstories",
+    "published_at": "2026-12-28T20:55:00+00:00",
+    "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+    "body": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets \u2014 any disruption could cause a supply glut",
+    "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+    "macro_score": 10,
+    "macro_buckets": [
+      "inflation",
+      "energy"
+    ]
+  },
+  {
+    "id": "www.marketwatch.com-2026-12-28T20-59-00+00-00-5",
+    "source": "www.marketwatch.com",
+    "feed_url": "https://www.marketwatch.com/rss/topstories",
+    "published_at": "2026-12-28T20:59:00+00:00",
+    "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+    "body": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president\u2019s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+    "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+    "macro_score": 8,
+    "macro_buckets": [
+      "policy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-29T03-40-51+00-00-6",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-28T01:00:07+00:00",
-    "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+    "published_at": "2026-12-29T03:40:51+00:00",
+    "title": "Brazil\u2019s Treasury sees debt-to-GDP ratio rising through 2031",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-    "macro_score": 9,
+    "url": "https://www.investing.com/news/economy-news/brazils-treasury-sees-debttogdp-ratio-rising-through-2031-5104995",
+    "macro_score": 6,
     "macro_buckets": [
-      "policy",
-      "inflation",
-      "fx"
+      "rates",
+      "growth"
     ]
   }
 ]

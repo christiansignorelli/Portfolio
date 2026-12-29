@@ -1,7 +1,244 @@
 [
   {
     "date": "2026-12-28",
-    "daily_brief": "2026-12-28: 1 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
+    "daily_brief": "2026-12-28: 2 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
+    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
+    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
+    "market_checks": [],
+    "feed_sources": [
+      "https://www.marketwatch.com/rss/topstories"
+    ],
+    "market_snapshot": [
+      {
+        "symbol": "SPY",
+        "label": "US equities",
+        "return_1d": -0.22,
+        "return_5d": 1.54,
+        "close": 738.5800170898438
+      },
+      {
+        "symbol": "TLT",
+        "label": "Long-duration Treasuries",
+        "return_1d": 0.0,
+        "return_5d": -0.83,
+        "close": 79.66999816894531
+      },
+      {
+        "symbol": "UUP",
+        "label": "US dollar proxy",
+        "return_1d": 0.34,
+        "return_5d": -2.33,
+        "close": 29.780000686645508
+      },
+      {
+        "symbol": "USO",
+        "label": "Oil proxy",
+        "return_1d": -0.38,
+        "return_5d": -0.82,
+        "close": 135.5
+      },
+      {
+        "symbol": "HYG",
+        "label": "High yield credit",
+        "return_1d": -0.1,
+        "return_5d": 0.33,
+        "close": 76.29000091552734
+      },
+      {
+        "symbol": "GLD",
+        "label": "Gold",
+        "return_1d": -1.03,
+        "return_5d": -1.49,
+        "close": 329.0199890136719
+      }
+    ],
+    "news_sentiment": {
+      "label": "insufficient_data",
+      "score": -1.0,
+      "display_score": -1.0,
+      "unique_documents": 2,
+      "positive_pct": 0.0,
+      "neutral_pct": 0.0,
+      "negative_pct": 100.0,
+      "average_confidence": 0.736
+    },
+    "market_regime": {
+      "label": "risk_off",
+      "score": -0.3,
+      "signals_used": 4,
+      "signals_available": 4,
+      "contributions": {
+        "SPY": -0.4,
+        "HYG": 0.0,
+        "TLT": 0.0,
+        "GLD": 0.1
+      },
+      "explanation": "Primary market proxies showed a broadly risk-off response.",
+      "data_quality_status": "complete"
+    },
+    "confirmation": {
+      "status": "insufficient_data",
+      "label": "Insufficient data",
+      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
+      "news_label": "insufficient_data",
+      "market_label": "risk_off"
+    },
+    "analyzed_coverage": [
+      {
+        "doc_id": "www.marketwatch.com-2026-12-28T20-55-00+00-00-6",
+        "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+        "source": "www.marketwatch.com",
+        "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+        "confidence": "high",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.9685585498809814,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 10,
+        "macro_buckets": [
+          "inflation",
+          "energy"
+        ],
+        "themes": [
+          "inflation",
+          "risk"
+        ],
+        "scores": {
+          "inflation": -2,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": -2
+        }
+      },
+      {
+        "doc_id": "www.marketwatch.com-2026-12-28T20-59-00+00-00-5",
+        "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+        "source": "www.marketwatch.com",
+        "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+        "confidence": "low",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.50322425365448,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 8,
+        "macro_buckets": [
+          "policy"
+        ],
+        "themes": [
+          "policy"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": -1,
+          "liquidity": 0,
+          "risk": 0
+        }
+      }
+    ],
+    "bucket_views": [
+      {
+        "name": "inflation",
+        "label": "negative news sentiment",
+        "score": -2,
+        "documents": [
+          {
+            "doc_id": "www.marketwatch.com-2026-12-28T20-55-00+00-00-6",
+            "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.9685585498809814,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 10,
+            "macro_buckets": [
+              "inflation",
+              "energy"
+            ],
+            "themes": [
+              "inflation",
+              "risk"
+            ],
+            "scores": {
+              "inflation": -2,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": -2
+            }
+          }
+        ]
+      },
+      {
+        "name": "energy",
+        "label": "negative news sentiment",
+        "score": -2,
+        "documents": [
+          {
+            "doc_id": "www.marketwatch.com-2026-12-28T20-55-00+00-00-6",
+            "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.9685585498809814,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 10,
+            "macro_buckets": [
+              "inflation",
+              "energy"
+            ],
+            "themes": [
+              "inflation",
+              "risk"
+            ],
+            "scores": {
+              "inflation": -2,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": -2
+            }
+          }
+        ]
+      },
+      {
+        "name": "policy",
+        "label": "negative news sentiment",
+        "score": -1,
+        "documents": [
+          {
+            "doc_id": "www.marketwatch.com-2026-12-28T20-59-00+00-00-5",
+            "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+            "confidence": "low",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.50322425365448,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 8,
+            "macro_buckets": [
+              "policy"
+            ],
+            "themes": [
+              "policy"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": -1,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      }
+    ],
+    "debug_documents": []
+  },
+  {
+    "date": "2026-12-29",
+    "daily_brief": "2026-12-29: 1 unique articles were analyzed. Top theme: uncategorized. There was not enough coverage for a reliable daily sentiment read.",
     "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
     "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
     "market_checks": [],
@@ -12,68 +249,68 @@
       {
         "symbol": "SPY",
         "label": "US equities",
-        "return_1d": 0.79,
-        "return_5d": 2.93,
-        "close": 740.22998046875
+        "return_1d": -0.22,
+        "return_5d": 1.54,
+        "close": 738.5800170898438
       },
       {
         "symbol": "TLT",
         "label": "Long-duration Treasuries",
-        "return_1d": -0.28,
-        "return_5d": -1.13,
+        "return_1d": 0.0,
+        "return_5d": -0.83,
         "close": 79.66999816894531
       },
       {
         "symbol": "UUP",
         "label": "US dollar proxy",
-        "return_1d": -0.24,
-        "return_5d": -2.18,
-        "close": 29.68000030517578
+        "return_1d": 0.34,
+        "return_5d": -2.33,
+        "close": 29.780000686645508
       },
       {
         "symbol": "USO",
         "label": "Oil proxy",
-        "return_1d": -1.05,
-        "return_5d": 0.0,
-        "close": 136.02000427246094
+        "return_1d": -0.38,
+        "return_5d": -0.82,
+        "close": 135.5
       },
       {
         "symbol": "HYG",
         "label": "High yield credit",
-        "return_1d": 0.22,
-        "return_5d": 0.14,
-        "close": 76.37000274658203
+        "return_1d": -0.1,
+        "return_5d": 0.33,
+        "close": 76.29000091552734
       },
       {
         "symbol": "GLD",
         "label": "Gold",
-        "return_1d": 0.34,
-        "return_5d": -1.99,
-        "close": 332.44000244140625
+        "return_1d": -1.03,
+        "return_5d": -1.49,
+        "close": 329.0199890136719
       }
     ],
     "news_sentiment": {
       "label": "insufficient_data",
-      "score": 0.0,
-      "display_score": 0.0,
+      "score": 1.0,
+      "display_score": 1.0,
       "unique_documents": 1,
-      "positive_pct": 0.0,
-      "neutral_pct": 100.0,
+      "positive_pct": 100.0,
+      "neutral_pct": 0.0,
       "negative_pct": 0.0,
-      "average_confidence": 0.625
+      "average_confidence": 0.948
     },
     "market_regime": {
-      "label": "risk_on",
-      "score": 0.8,
+      "label": "risk_off",
+      "score": -0.3,
       "signals_used": 4,
       "signals_available": 4,
       "contributions": {
-        "SPY": 0.4,
-        "HYG": 0.35,
-        "TLT": 0.15,
-        "GLD": -0.1
+        "SPY": -0.4,
+        "HYG": 0.0,
+        "TLT": 0.0,
+        "GLD": 0.1
       },
-      "explanation": "Primary market proxies showed a broadly risk-on response.",
+      "explanation": "Primary market proxies showed a broadly risk-off response.",
       "data_quality_status": "complete"
     },
     "confirmation": {
@@ -81,26 +318,25 @@
       "label": "Insufficient data",
       "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
       "news_label": "insufficient_data",
-      "market_label": "risk_on"
+      "market_label": "risk_off"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
-        "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+        "doc_id": "www.investing.com-2026-12-29T03-40-51+00-00-6",
+        "title": "Brazil\u2019s Treasury sees debt-to-GDP ratio rising through 2031",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-        "confidence": "low",
-        "sentiment_label": "neutral",
-        "sentiment_confidence": 0.6252014636993408,
-        "summary_label": "neutral-financial-sentiment",
-        "macro_score": 9,
+        "url": "https://www.investing.com/news/economy-news/brazils-treasury-sees-debttogdp-ratio-rising-through-2031-5104995",
+        "confidence": "high",
+        "sentiment_label": "positive",
+        "sentiment_confidence": 0.9475067853927612,
+        "summary_label": "positive-financial-sentiment",
+        "macro_score": 6,
         "macro_buckets": [
-          "policy",
-          "inflation",
-          "fx"
+          "rates",
+          "growth"
         ],
         "themes": [
-          "inflation"
+          "uncategorized"
         ],
         "scores": {
           "inflation": 0,
@@ -113,27 +349,26 @@
     ],
     "bucket_views": [
       {
-        "name": "policy",
+        "name": "rates",
         "label": "neutral news sentiment",
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
-            "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+            "doc_id": "www.investing.com-2026-12-29T03-40-51+00-00-6",
+            "title": "Brazil\u2019s Treasury sees debt-to-GDP ratio rising through 2031",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-            "confidence": "low",
-            "sentiment_label": "neutral",
-            "sentiment_confidence": 0.6252014636993408,
-            "summary_label": "neutral-financial-sentiment",
-            "macro_score": 9,
+            "url": "https://www.investing.com/news/economy-news/brazils-treasury-sees-debttogdp-ratio-rising-through-2031-5104995",
+            "confidence": "high",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.9475067853927612,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
             "macro_buckets": [
-              "policy",
-              "inflation",
-              "fx"
+              "rates",
+              "growth"
             ],
             "themes": [
-              "inflation"
+              "uncategorized"
             ],
             "scores": {
               "inflation": 0,
@@ -146,60 +381,26 @@
         ]
       },
       {
-        "name": "inflation",
+        "name": "growth",
         "label": "neutral news sentiment",
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
-            "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+            "doc_id": "www.investing.com-2026-12-29T03-40-51+00-00-6",
+            "title": "Brazil\u2019s Treasury sees debt-to-GDP ratio rising through 2031",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-            "confidence": "low",
-            "sentiment_label": "neutral",
-            "sentiment_confidence": 0.6252014636993408,
-            "summary_label": "neutral-financial-sentiment",
-            "macro_score": 9,
+            "url": "https://www.investing.com/news/economy-news/brazils-treasury-sees-debttogdp-ratio-rising-through-2031-5104995",
+            "confidence": "high",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.9475067853927612,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
             "macro_buckets": [
-              "policy",
-              "inflation",
-              "fx"
+              "rates",
+              "growth"
             ],
             "themes": [
-              "inflation"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "fx",
-        "label": "neutral news sentiment",
-        "score": 0,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-28T01-00-07+00-00-1",
-            "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
-            "confidence": "low",
-            "sentiment_label": "neutral",
-            "sentiment_confidence": 0.6252014636993408,
-            "summary_label": "neutral-financial-sentiment",
-            "macro_score": 9,
-            "macro_buckets": [
-              "policy",
-              "inflation",
-              "fx"
-            ],
-            "themes": [
-              "inflation"
+              "uncategorized"
             ],
             "scores": {
               "inflation": 0,
