@@ -1,7 +1,7 @@
 [
   {
-    "date": "2026-12-28",
-    "daily_brief": "2026-12-28: 2 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
+    "date": "2026-12-29",
+    "daily_brief": "2026-12-29: 1 unique articles were analyzed. Top theme: growth. There was not enough coverage for a reliable daily sentiment read.",
     "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
     "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
     "market_checks": [],
@@ -56,11 +56,11 @@
       "label": "insufficient_data",
       "score": -1.0,
       "display_score": -1.0,
-      "unique_documents": 2,
+      "unique_documents": 1,
       "positive_pct": 0.0,
       "neutral_pct": 0.0,
       "negative_pct": 100.0,
-      "average_confidence": 0.736
+      "average_confidence": 0.938
     },
     "market_regime": {
       "label": "risk_off",
@@ -85,51 +85,25 @@
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.marketwatch.com-2026-12-28T20-55-00+00-00-6",
-        "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+        "doc_id": "www.marketwatch.com-2026-12-29T18-43-00+00-00-7",
+        "title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
         "source": "www.marketwatch.com",
-        "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+        "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
         "confidence": "high",
         "sentiment_label": "negative",
-        "sentiment_confidence": 0.9685585498809814,
+        "sentiment_confidence": 0.9376819729804993,
         "summary_label": "negative-financial-sentiment",
-        "macro_score": 10,
+        "macro_score": 5,
         "macro_buckets": [
-          "inflation",
-          "energy"
+          "growth"
         ],
         "themes": [
-          "inflation",
-          "risk"
-        ],
-        "scores": {
-          "inflation": -2,
-          "growth": 0,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": -2
-        }
-      },
-      {
-        "doc_id": "www.marketwatch.com-2026-12-28T20-59-00+00-00-5",
-        "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-        "source": "www.marketwatch.com",
-        "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-        "confidence": "low",
-        "sentiment_label": "negative",
-        "sentiment_confidence": 0.50322425365448,
-        "summary_label": "negative-financial-sentiment",
-        "macro_score": 8,
-        "macro_buckets": [
-          "policy"
-        ],
-        "themes": [
-          "policy"
+          "growth"
         ],
         "scores": {
           "inflation": 0,
-          "growth": 0,
-          "policy": -1,
+          "growth": -2,
+          "policy": 0,
           "liquidity": 0,
           "risk": 0
         }
@@ -137,96 +111,30 @@
     ],
     "bucket_views": [
       {
-        "name": "inflation",
+        "name": "growth",
         "label": "negative news sentiment",
         "score": -2,
         "documents": [
           {
-            "doc_id": "www.marketwatch.com-2026-12-28T20-55-00+00-00-6",
-            "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+            "doc_id": "www.marketwatch.com-2026-12-29T18-43-00+00-00-7",
+            "title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
             "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+            "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
             "confidence": "high",
             "sentiment_label": "negative",
-            "sentiment_confidence": 0.9685585498809814,
+            "sentiment_confidence": 0.9376819729804993,
             "summary_label": "negative-financial-sentiment",
-            "macro_score": 10,
+            "macro_score": 5,
             "macro_buckets": [
-              "inflation",
-              "energy"
+              "growth"
             ],
             "themes": [
-              "inflation",
-              "risk"
-            ],
-            "scores": {
-              "inflation": -2,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": -2
-            }
-          }
-        ]
-      },
-      {
-        "name": "energy",
-        "label": "negative news sentiment",
-        "score": -2,
-        "documents": [
-          {
-            "doc_id": "www.marketwatch.com-2026-12-28T20-55-00+00-00-6",
-            "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-            "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-            "confidence": "high",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.9685585498809814,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 10,
-            "macro_buckets": [
-              "inflation",
-              "energy"
-            ],
-            "themes": [
-              "inflation",
-              "risk"
-            ],
-            "scores": {
-              "inflation": -2,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": -2
-            }
-          }
-        ]
-      },
-      {
-        "name": "policy",
-        "label": "negative news sentiment",
-        "score": -1,
-        "documents": [
-          {
-            "doc_id": "www.marketwatch.com-2026-12-28T20-59-00+00-00-5",
-            "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-            "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-            "confidence": "low",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.50322425365448,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 8,
-            "macro_buckets": [
-              "policy"
-            ],
-            "themes": [
-              "policy"
+              "growth"
             ],
             "scores": {
               "inflation": 0,
-              "growth": 0,
-              "policy": -1,
+              "growth": -2,
+              "policy": 0,
               "liquidity": 0,
               "risk": 0
             }
@@ -237,10 +145,10 @@
     "debug_documents": []
   },
   {
-    "date": "2026-12-29",
-    "daily_brief": "2026-12-29: 1 unique articles were analyzed. Top theme: uncategorized. There was not enough coverage for a reliable daily sentiment read.",
-    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
-    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
+    "date": "2026-12-30",
+    "daily_brief": "2026-12-30: 3 unique articles were analyzed. News sentiment was negative. Top theme: uncategorized.",
+    "macro_read": "Macro read: Inflation, Policy, Risk coverage showed a predominantly negative tone.",
+    "market_confirmation": "News sentiment and the market\u2019s risk response moved in the same direction.",
     "market_checks": [],
     "feed_sources": [
       "https://www.investing.com/rss/news_14.rss"
@@ -290,14 +198,14 @@
       }
     ],
     "news_sentiment": {
-      "label": "insufficient_data",
-      "score": 1.0,
-      "display_score": 1.0,
-      "unique_documents": 1,
-      "positive_pct": 100.0,
-      "neutral_pct": 0.0,
-      "negative_pct": 0.0,
-      "average_confidence": 0.948
+      "label": "negative",
+      "score": -0.6666666666666666,
+      "display_score": -0.67,
+      "unique_documents": 3,
+      "positive_pct": 0.0,
+      "neutral_pct": 33.3,
+      "negative_pct": 66.7,
+      "average_confidence": 0.845
     },
     "market_regime": {
       "label": "risk_off",
@@ -314,26 +222,77 @@
       "data_quality_status": "complete"
     },
     "confirmation": {
-      "status": "insufficient_data",
-      "label": "Insufficient data",
-      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
-      "news_label": "insufficient_data",
+      "status": "confirmed",
+      "label": "Confirmed",
+      "explanation": "News sentiment and the market\u2019s risk response moved in the same direction.",
+      "news_label": "negative",
       "market_label": "risk_off"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-29T03-40-51+00-00-6",
-        "title": "Brazil\u2019s Treasury sees debt-to-GDP ratio rising through 2031",
+        "doc_id": "www.investing.com-2026-12-30T01-52-26+00-00-9",
+        "title": "Cuba tensions, higher oil prices and Fed rate bets - what\u2019s moving markets",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/brazils-treasury-sees-debttogdp-ratio-rising-through-2031-5104995",
-        "confidence": "high",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.9475067853927612,
-        "summary_label": "positive-financial-sentiment",
+        "url": "https://www.investing.com/news/economy-news/cuba-tensions-higher-oil-prices-and-fed-rate-bets--whats-moving-markets-5105805",
+        "confidence": "medium",
+        "sentiment_label": "neutral",
+        "sentiment_confidence": 0.8028053045272827,
+        "summary_label": "neutral-financial-sentiment",
+        "macro_score": 11,
+        "macro_buckets": [
+          "policy",
+          "inflation",
+          "energy"
+        ],
+        "themes": [
+          "inflation",
+          "policy",
+          "risk"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-30T01-52-26+00-00-4",
+        "title": "Canadian 10-year bond yield rises as global debt selloff pressures markets",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/canadian-10year-bond-yield-rises-as-global-debt-selloff-pressures-markets-5106422",
+        "confidence": "medium",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.8284661769866943,
+        "summary_label": "negative-financial-sentiment",
         "macro_score": 6,
         "macro_buckets": [
-          "rates",
-          "growth"
+          "rates"
+        ],
+        "themes": [
+          "uncategorized"
+        ],
+        "scores": {
+          "inflation": 0,
+          "growth": 0,
+          "policy": 0,
+          "liquidity": 0,
+          "risk": 0
+        }
+      },
+      {
+        "doc_id": "www.investing.com-2026-12-30T01-52-26+00-00-2",
+        "title": "Equities end lower as AI worries, rising yields stir caution",
+        "source": "www.investing.com",
+        "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+        "confidence": "high",
+        "sentiment_label": "negative",
+        "sentiment_confidence": 0.9025816917419434,
+        "summary_label": "negative-financial-sentiment",
+        "macro_score": 4,
+        "macro_buckets": [
+          "rates"
         ],
         "themes": [
           "uncategorized"
@@ -354,18 +313,41 @@
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-29T03-40-51+00-00-6",
-            "title": "Brazil\u2019s Treasury sees debt-to-GDP ratio rising through 2031",
+            "doc_id": "www.investing.com-2026-12-30T01-52-26+00-00-4",
+            "title": "Canadian 10-year bond yield rises as global debt selloff pressures markets",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/brazils-treasury-sees-debttogdp-ratio-rising-through-2031-5104995",
-            "confidence": "high",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.9475067853927612,
-            "summary_label": "positive-financial-sentiment",
+            "url": "https://www.investing.com/news/economy-news/canadian-10year-bond-yield-rises-as-global-debt-selloff-pressures-markets-5106422",
+            "confidence": "medium",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.8284661769866943,
+            "summary_label": "negative-financial-sentiment",
             "macro_score": 6,
             "macro_buckets": [
-              "rates",
-              "growth"
+              "rates"
+            ],
+            "themes": [
+              "uncategorized"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          },
+          {
+            "doc_id": "www.investing.com-2026-12-30T01-52-26+00-00-2",
+            "title": "Equities end lower as AI worries, rising yields stir caution",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+            "confidence": "high",
+            "sentiment_label": "negative",
+            "sentiment_confidence": 0.9025816917419434,
+            "summary_label": "negative-financial-sentiment",
+            "macro_score": 4,
+            "macro_buckets": [
+              "rates"
             ],
             "themes": [
               "uncategorized"
@@ -381,26 +363,99 @@
         ]
       },
       {
-        "name": "growth",
+        "name": "policy",
         "label": "neutral news sentiment",
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-29T03-40-51+00-00-6",
-            "title": "Brazil\u2019s Treasury sees debt-to-GDP ratio rising through 2031",
+            "doc_id": "www.investing.com-2026-12-30T01-52-26+00-00-9",
+            "title": "Cuba tensions, higher oil prices and Fed rate bets - what\u2019s moving markets",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/brazils-treasury-sees-debttogdp-ratio-rising-through-2031-5104995",
-            "confidence": "high",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.9475067853927612,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
+            "url": "https://www.investing.com/news/economy-news/cuba-tensions-higher-oil-prices-and-fed-rate-bets--whats-moving-markets-5105805",
+            "confidence": "medium",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.8028053045272827,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 11,
             "macro_buckets": [
-              "rates",
-              "growth"
+              "policy",
+              "inflation",
+              "energy"
             ],
             "themes": [
-              "uncategorized"
+              "inflation",
+              "policy",
+              "risk"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "inflation",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-30T01-52-26+00-00-9",
+            "title": "Cuba tensions, higher oil prices and Fed rate bets - what\u2019s moving markets",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/cuba-tensions-higher-oil-prices-and-fed-rate-bets--whats-moving-markets-5105805",
+            "confidence": "medium",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.8028053045272827,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 11,
+            "macro_buckets": [
+              "policy",
+              "inflation",
+              "energy"
+            ],
+            "themes": [
+              "inflation",
+              "policy",
+              "risk"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "energy",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.investing.com-2026-12-30T01-52-26+00-00-9",
+            "title": "Cuba tensions, higher oil prices and Fed rate bets - what\u2019s moving markets",
+            "source": "www.investing.com",
+            "url": "https://www.investing.com/news/economy-news/cuba-tensions-higher-oil-prices-and-fed-rate-bets--whats-moving-markets-5105805",
+            "confidence": "medium",
+            "sentiment_label": "neutral",
+            "sentiment_confidence": 0.8028053045272827,
+            "summary_label": "neutral-financial-sentiment",
+            "macro_score": 11,
+            "macro_buckets": [
+              "policy",
+              "inflation",
+              "energy"
+            ],
+            "themes": [
+              "inflation",
+              "policy",
+              "risk"
             ],
             "scores": {
               "inflation": 0,
