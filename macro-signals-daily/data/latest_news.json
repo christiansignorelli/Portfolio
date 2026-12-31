@@ -1,53 +1,108 @@
 [
   {
-    "id": "www.investing.com-2026-12-30T01-52-26+00-00-9",
-    "source": "www.investing.com",
-    "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-30T01:52:26+00:00",
-    "title": "Cuba tensions, higher oil prices and Fed rate bets - what\u2019s moving markets",
-    "body": "",
-    "url": "https://www.investing.com/news/economy-news/cuba-tensions-higher-oil-prices-and-fed-rate-bets--whats-moving-markets-5105805",
-    "macro_score": 11,
+    "id": "www.marketwatch.com-2026-12-30T19-42-00+00-00-8",
+    "source": "www.marketwatch.com",
+    "feed_url": "https://www.marketwatch.com/rss/topstories",
+    "published_at": "2026-12-30T19:42:00+00:00",
+    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+    "body": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
+    "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+    "macro_score": 12,
     "macro_buckets": [
       "policy",
-      "inflation",
-      "energy"
+      "inflation"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-30T01-52-26+00-00-4",
+    "id": "www.investing.com-2026-12-31T01-42-28+00-00-4",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-30T01:52:26+00:00",
-    "title": "Canadian 10-year bond yield rises as global debt selloff pressures markets",
+    "published_at": "2026-12-31T01:42:28+00:00",
+    "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/canadian-10year-bond-yield-rises-as-global-debt-selloff-pressures-markets-5106422",
-    "macro_score": 6,
+    "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
+    "macro_score": 9,
+    "macro_buckets": [
+      "policy",
+      "inflation"
+    ]
+  },
+  {
+    "id": "www.marketwatch.com-2026-12-30T19-41-00+00-00-9",
+    "source": "www.marketwatch.com",
+    "feed_url": "https://www.marketwatch.com/rss/topstories",
+    "published_at": "2026-12-30T19:41:00+00:00",
+    "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
+    "body": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+    "macro_score": 8,
     "macro_buckets": [
       "rates"
     ]
   },
   {
-    "id": "www.marketwatch.com-2026-12-29T18-43-00+00-00-7",
-    "source": "www.marketwatch.com",
-    "feed_url": "https://www.marketwatch.com/rss/topstories",
-    "published_at": "2026-12-29T18:43:00+00:00",
-    "title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
-    "body": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-    "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-    "macro_score": 5,
+    "id": "www.investing.com-2026-12-31T01-42-28+00-00-6",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-31T01:42:28+00:00",
+    "title": "Dollar holds gains after Fed meeting minutes",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
+    "macro_score": 6,
     "macro_buckets": [
-      "growth"
+      "policy",
+      "fx"
     ]
   },
   {
-    "id": "www.investing.com-2026-12-30T01-52-26+00-00-2",
+    "id": "www.investing.com-2026-12-31T01-42-28+00-00-7",
     "source": "www.investing.com",
     "feed_url": "https://www.investing.com/rss/news_14.rss",
-    "published_at": "2026-12-30T01:52:26+00:00",
-    "title": "Equities end lower as AI worries, rising yields stir caution",
+    "published_at": "2026-12-31T01:42:28+00:00",
+    "title": "Almost all Fed monetary policy committee participants see more rate hikes likely",
     "body": "",
-    "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+    "url": "https://www.investing.com/news/economy-news/almost-all-fed-monetary-policy-committee-participants-see-more-rate-hikes-likely-5107723",
+    "macro_score": 6,
+    "macro_buckets": [
+      "policy"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-31T01-42-28+00-00-10",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-31T01:42:28+00:00",
+    "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/european-shares-set-for-best-month-since-april-fed-minutes-eyed-5107137",
+    "macro_score": 6,
+    "macro_buckets": [
+      "policy",
+      "fx"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-31T01-42-28+00-00-1",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-31T01:42:28+00:00",
+    "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite-5108387",
+    "macro_score": 4,
+    "macro_buckets": [
+      "policy",
+      "inflation"
+    ]
+  },
+  {
+    "id": "www.investing.com-2026-12-31T01-42-28+00-00-8",
+    "source": "www.investing.com",
+    "feed_url": "https://www.investing.com/rss/news_14.rss",
+    "published_at": "2026-12-31T01:42:28+00:00",
+    "title": "Markets in 2026: Bombs, bonds and bots",
+    "body": "",
+    "url": "https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
     "macro_score": 4,
     "macro_buckets": [
       "rates"
