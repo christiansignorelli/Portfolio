@@ -1,7 +1,7 @@
 [
   {
-    "date": "2026-12-30",
-    "daily_brief": "2026-12-30: 2 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
+    "date": "2026-12-31",
+    "daily_brief": "2026-12-31: 1 unique articles were analyzed. Top theme: uncategorized. There was not enough coverage for a reliable daily sentiment read.",
     "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
     "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
     "market_checks": [],
@@ -12,68 +12,68 @@
       {
         "symbol": "SPY",
         "label": "US equities",
-        "return_1d": -0.31,
-        "return_5d": 0.65,
-        "close": 736.27001953125
+        "return_1d": -0.9,
+        "return_5d": 0.12,
+        "close": 729.6099853515625
       },
       {
         "symbol": "TLT",
         "label": "Long-duration Treasuries",
-        "return_1d": -0.28,
-        "return_5d": -0.66,
-        "close": 79.44999694824219
+        "return_1d": -0.35,
+        "return_5d": -0.89,
+        "close": 79.16999816894531
       },
       {
         "symbol": "UUP",
         "label": "US dollar proxy",
-        "return_1d": 0.47,
-        "return_5d": 0.77,
-        "close": 29.920000076293945
+        "return_1d": 0.13,
+        "return_5d": 0.94,
+        "close": 29.959999084472656
       },
       {
         "symbol": "USO",
         "label": "Oil proxy",
-        "return_1d": -1.75,
-        "return_5d": -3.49,
-        "close": 133.1300048828125
+        "return_1d": -2.12,
+        "return_5d": -8.61,
+        "close": 130.30999755859375
       },
       {
         "symbol": "HYG",
         "label": "High yield credit",
-        "return_1d": -0.01,
-        "return_5d": 0.16,
-        "close": 76.27999877929688
+        "return_1d": -0.26,
+        "return_5d": -0.05,
+        "close": 76.08000183105469
       },
       {
         "symbol": "GLD",
         "label": "Gold",
-        "return_1d": -1.45,
-        "return_5d": -2.13,
-        "close": 324.239990234375
+        "return_1d": -0.62,
+        "return_5d": -2.26,
+        "close": 322.2300109863281
       }
     ],
     "news_sentiment": {
       "label": "insufficient_data",
       "score": 1.0,
       "display_score": 1.0,
-      "unique_documents": 2,
+      "unique_documents": 1,
       "positive_pct": 100.0,
       "neutral_pct": 0.0,
       "negative_pct": 0.0,
-      "average_confidence": 0.652
+      "average_confidence": 0.682
     },
     "market_regime": {
-      "label": "mixed",
-      "score": -0.15,
+      "label": "risk_off",
+      "score": -0.5,
       "signals_used": 4,
       "signals_available": 4,
       "contributions": {
         "SPY": -0.4,
-        "HYG": 0.0,
+        "HYG": -0.35,
         "TLT": 0.15,
         "GLD": 0.1
       },
-      "explanation": "The major market proxies gave a mixed risk signal.",
+      "explanation": "Primary market proxies showed a broadly risk-off response.",
       "data_quality_status": "complete"
     },
     "confirmation": {
@@ -81,47 +81,22 @@
       "label": "Insufficient data",
       "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
       "news_label": "insufficient_data",
-      "market_label": "mixed"
+      "market_label": "risk_off"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.marketwatch.com-2026-12-30T19-42-00+00-00-8",
-        "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+        "doc_id": "www.marketwatch.com-2026-12-31T18-43-00+00-00-8",
+        "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
         "source": "www.marketwatch.com",
-        "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-        "confidence": "low",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.6318512558937073,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 12,
-        "macro_buckets": [
-          "policy",
-          "inflation"
-        ],
-        "themes": [
-          "inflation",
-          "policy"
-        ],
-        "scores": {
-          "inflation": 1,
-          "growth": 0,
-          "policy": 1,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.marketwatch.com-2026-12-30T19-41-00+00-00-9",
-        "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
-        "source": "www.marketwatch.com",
-        "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+        "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
         "confidence": "medium",
         "sentiment_label": "positive",
-        "sentiment_confidence": 0.6723535060882568,
+        "sentiment_confidence": 0.6822941303253174,
         "summary_label": "positive-financial-sentiment",
-        "macro_score": 8,
+        "macro_score": 6,
         "macro_buckets": [
-          "rates"
+          "rates",
+          "growth"
         ],
         "themes": [
           "uncategorized"
@@ -137,88 +112,55 @@
     ],
     "bucket_views": [
       {
-        "name": "policy",
-        "label": "positive news sentiment",
-        "score": 1,
-        "documents": [
-          {
-            "doc_id": "www.marketwatch.com-2026-12-30T19-42-00+00-00-8",
-            "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-            "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-            "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.6318512558937073,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 12,
-            "macro_buckets": [
-              "policy",
-              "inflation"
-            ],
-            "themes": [
-              "inflation",
-              "policy"
-            ],
-            "scores": {
-              "inflation": 1,
-              "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "inflation",
-        "label": "positive news sentiment",
-        "score": 1,
-        "documents": [
-          {
-            "doc_id": "www.marketwatch.com-2026-12-30T19-42-00+00-00-8",
-            "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-            "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-            "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.6318512558937073,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 12,
-            "macro_buckets": [
-              "policy",
-              "inflation"
-            ],
-            "themes": [
-              "inflation",
-              "policy"
-            ],
-            "scores": {
-              "inflation": 1,
-              "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
         "name": "rates",
         "label": "neutral news sentiment",
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.marketwatch.com-2026-12-30T19-41-00+00-00-9",
-            "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
+            "doc_id": "www.marketwatch.com-2026-12-31T18-43-00+00-00-8",
+            "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
             "source": "www.marketwatch.com",
-            "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+            "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
             "confidence": "medium",
             "sentiment_label": "positive",
-            "sentiment_confidence": 0.6723535060882568,
+            "sentiment_confidence": 0.6822941303253174,
             "summary_label": "positive-financial-sentiment",
-            "macro_score": 8,
+            "macro_score": 6,
             "macro_buckets": [
-              "rates"
+              "rates",
+              "growth"
+            ],
+            "themes": [
+              "uncategorized"
+            ],
+            "scores": {
+              "inflation": 0,
+              "growth": 0,
+              "policy": 0,
+              "liquidity": 0,
+              "risk": 0
+            }
+          }
+        ]
+      },
+      {
+        "name": "growth",
+        "label": "neutral news sentiment",
+        "score": 0,
+        "documents": [
+          {
+            "doc_id": "www.marketwatch.com-2026-12-31T18-43-00+00-00-8",
+            "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+            "source": "www.marketwatch.com",
+            "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+            "confidence": "medium",
+            "sentiment_label": "positive",
+            "sentiment_confidence": 0.6822941303253174,
+            "summary_label": "positive-financial-sentiment",
+            "macro_score": 6,
+            "macro_buckets": [
+              "rates",
+              "growth"
             ],
             "themes": [
               "uncategorized"
@@ -237,10 +179,10 @@
     "debug_documents": []
   },
   {
-    "date": "2026-12-31",
-    "daily_brief": "2026-12-31: 6 unique articles were analyzed. News sentiment was positive. Top theme: policy.",
-    "macro_read": "Macro read: Policy, Inflation coverage showed a predominantly positive tone.",
-    "market_confirmation": "News sentiment had a directional bias, but the broader market response was mixed.",
+    "date": "2027-01-01",
+    "daily_brief": "2027-01-01: 2 unique articles were analyzed. Top theme: inflation. There was not enough coverage for a reliable daily sentiment read.",
+    "macro_read": "Macro read: there was not enough unique coverage to form a reliable daily news sentiment signal.",
+    "market_confirmation": "There was not enough reliable news or market data to evaluate confirmation.",
     "market_checks": [],
     "feed_sources": [
       "https://www.investing.com/rss/news_14.rss"
@@ -249,86 +191,86 @@
       {
         "symbol": "SPY",
         "label": "US equities",
-        "return_1d": -0.31,
-        "return_5d": 0.65,
-        "close": 736.27001953125
+        "return_1d": -0.9,
+        "return_5d": 0.12,
+        "close": 729.6099853515625
       },
       {
         "symbol": "TLT",
         "label": "Long-duration Treasuries",
-        "return_1d": -0.28,
-        "return_5d": -0.66,
-        "close": 79.44999694824219
+        "return_1d": -0.35,
+        "return_5d": -0.89,
+        "close": 79.16999816894531
       },
       {
         "symbol": "UUP",
         "label": "US dollar proxy",
-        "return_1d": 0.47,
-        "return_5d": 0.77,
-        "close": 29.920000076293945
+        "return_1d": 0.13,
+        "return_5d": 0.94,
+        "close": 29.959999084472656
       },
       {
         "symbol": "USO",
         "label": "Oil proxy",
-        "return_1d": -1.75,
-        "return_5d": -3.49,
-        "close": 133.1300048828125
+        "return_1d": -2.12,
+        "return_5d": -8.61,
+        "close": 130.30999755859375
       },
       {
         "symbol": "HYG",
         "label": "High yield credit",
-        "return_1d": -0.01,
-        "return_5d": 0.16,
-        "close": 76.27999877929688
+        "return_1d": -0.26,
+        "return_5d": -0.05,
+        "close": 76.08000183105469
       },
       {
         "symbol": "GLD",
         "label": "Gold",
-        "return_1d": -1.45,
-        "return_5d": -2.13,
-        "close": 324.239990234375
+        "return_1d": -0.62,
+        "return_5d": -2.26,
+        "close": 322.2300109863281
       }
     ],
     "news_sentiment": {
-      "label": "positive",
-      "score": 0.3333333333333333,
-      "display_score": 0.33,
-      "unique_documents": 6,
-      "positive_pct": 50.0,
-      "neutral_pct": 33.3,
-      "negative_pct": 16.7,
-      "average_confidence": 0.706
+      "label": "insufficient_data",
+      "score": 1.0,
+      "display_score": 1.0,
+      "unique_documents": 2,
+      "positive_pct": 100.0,
+      "neutral_pct": 0.0,
+      "negative_pct": 0.0,
+      "average_confidence": 0.58
     },
     "market_regime": {
-      "label": "mixed",
-      "score": -0.15,
+      "label": "risk_off",
+      "score": -0.5,
       "signals_used": 4,
       "signals_available": 4,
       "contributions": {
         "SPY": -0.4,
-        "HYG": 0.0,
+        "HYG": -0.35,
         "TLT": 0.15,
         "GLD": 0.1
       },
-      "explanation": "The major market proxies gave a mixed risk signal.",
+      "explanation": "Primary market proxies showed a broadly risk-off response.",
       "data_quality_status": "complete"
     },
     "confirmation": {
-      "status": "unconfirmed",
-      "label": "Unconfirmed",
-      "explanation": "News sentiment had a directional bias, but the broader market response was mixed.",
-      "news_label": "positive",
-      "market_label": "mixed"
+      "status": "insufficient_data",
+      "label": "Insufficient data",
+      "explanation": "There was not enough reliable news or market data to evaluate confirmation.",
+      "news_label": "insufficient_data",
+      "market_label": "risk_off"
     },
     "analyzed_coverage": [
       {
-        "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-4",
-        "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+        "doc_id": "www.investing.com-2027-01-01T01-54-31+00-00-10",
+        "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
-        "confidence": "medium",
+        "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
+        "confidence": "low",
         "sentiment_label": "positive",
-        "sentiment_confidence": 0.7604633569717407,
+        "sentiment_confidence": 0.6068775653839111,
         "summary_label": "positive-financial-sentiment",
         "macro_score": 9,
         "macro_buckets": [
@@ -337,102 +279,29 @@
         ],
         "themes": [
           "inflation",
-          "policy"
+          "policy",
+          "risk"
         ],
         "scores": {
           "inflation": 1,
           "growth": 0,
           "policy": 1,
           "liquidity": 0,
-          "risk": 0
+          "risk": 1
         }
       },
       {
-        "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-7",
-        "title": "Almost all Fed monetary policy committee participants see more rate hikes likely",
+        "doc_id": "www.investing.com-2027-01-01T01-54-31+00-00-6",
+        "title": "Jobs data could provide early 2027 jolt for US stocks",
         "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/almost-all-fed-monetary-policy-committee-participants-see-more-rate-hikes-likely-5107723",
-        "confidence": "low",
-        "sentiment_label": "neutral",
-        "sentiment_confidence": 0.6099653244018555,
-        "summary_label": "neutral-financial-sentiment",
-        "macro_score": 6,
-        "macro_buckets": [
-          "policy"
-        ],
-        "themes": [
-          "policy"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 0,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-6",
-        "title": "Dollar holds gains after Fed meeting minutes",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
+        "url": "https://www.investing.com/news/economy-news/jobs-data-could-provide-early-2027-jolt-for-us-stocks-5108602",
         "confidence": "low",
         "sentiment_label": "positive",
-        "sentiment_confidence": 0.5935670733451843,
+        "sentiment_confidence": 0.5524402260780334,
         "summary_label": "positive-financial-sentiment",
-        "macro_score": 6,
-        "macro_buckets": [
-          "policy",
-          "fx"
-        ],
-        "themes": [
-          "policy"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 0,
-          "policy": 1,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-10",
-        "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/european-shares-set-for-best-month-since-april-fed-minutes-eyed-5107137",
-        "confidence": "low",
-        "sentiment_label": "positive",
-        "sentiment_confidence": 0.4979395866394043,
-        "summary_label": "positive-financial-sentiment",
-        "macro_score": 6,
-        "macro_buckets": [
-          "policy",
-          "fx"
-        ],
-        "themes": [
-          "policy"
-        ],
-        "scores": {
-          "inflation": 0,
-          "growth": 0,
-          "policy": 1,
-          "liquidity": 0,
-          "risk": 0
-        }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-8",
-        "title": "Markets in 2026: Bombs, bonds and bots",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
-        "confidence": "high",
-        "sentiment_label": "neutral",
-        "sentiment_confidence": 0.9266257882118225,
-        "summary_label": "neutral-financial-sentiment",
         "macro_score": 4,
         "macro_buckets": [
-          "rates"
+          "labor"
         ],
         "themes": [
           "uncategorized"
@@ -444,47 +313,22 @@
           "liquidity": 0,
           "risk": 0
         }
-      },
-      {
-        "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-1",
-        "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-        "source": "www.investing.com",
-        "url": "https://www.investing.com/news/economy-news/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite-5108387",
-        "confidence": "medium",
-        "sentiment_label": "negative",
-        "sentiment_confidence": 0.849245011806488,
-        "summary_label": "negative-financial-sentiment",
-        "macro_score": 4,
-        "macro_buckets": [
-          "policy",
-          "inflation"
-        ],
-        "themes": [
-          "inflation"
-        ],
-        "scores": {
-          "inflation": -1,
-          "growth": 0,
-          "policy": 0,
-          "liquidity": 0,
-          "risk": 0
-        }
       }
     ],
     "bucket_views": [
       {
         "name": "policy",
         "label": "positive news sentiment",
-        "score": 3,
+        "score": 1,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-4",
-            "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+            "doc_id": "www.investing.com-2027-01-01T01-54-31+00-00-10",
+            "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
-            "confidence": "medium",
+            "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
+            "confidence": "low",
             "sentiment_label": "positive",
-            "sentiment_confidence": 0.7604633569717407,
+            "sentiment_confidence": 0.6068775653839111,
             "summary_label": "positive-financial-sentiment",
             "macro_score": 9,
             "macro_buckets": [
@@ -493,81 +337,32 @@
             ],
             "themes": [
               "inflation",
-              "policy"
+              "policy",
+              "risk"
             ],
             "scores": {
               "inflation": 1,
               "growth": 0,
               "policy": 1,
               "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-10",
-            "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/european-shares-set-for-best-month-since-april-fed-minutes-eyed-5107137",
-            "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.4979395866394043,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-6",
-            "title": "Dollar holds gains after Fed meeting minutes",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
-            "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.5935670733451843,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
-              "risk": 0
+              "risk": 1
             }
           }
         ]
       },
       {
         "name": "inflation",
-        "label": "neutral news sentiment",
-        "score": 0,
+        "label": "positive news sentiment",
+        "score": 1,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-4",
-            "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+            "doc_id": "www.investing.com-2027-01-01T01-54-31+00-00-10",
+            "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
-            "confidence": "medium",
+            "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
+            "confidence": "low",
             "sentiment_label": "positive",
-            "sentiment_confidence": 0.7604633569717407,
+            "sentiment_confidence": 0.6068775653839111,
             "summary_label": "positive-financial-sentiment",
             "macro_score": 9,
             "macro_buckets": [
@@ -576,117 +371,36 @@
             ],
             "themes": [
               "inflation",
-              "policy"
+              "policy",
+              "risk"
             ],
             "scores": {
               "inflation": 1,
               "growth": 0,
               "policy": 1,
               "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-1",
-            "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite-5108387",
-            "confidence": "medium",
-            "sentiment_label": "negative",
-            "sentiment_confidence": 0.849245011806488,
-            "summary_label": "negative-financial-sentiment",
-            "macro_score": 4,
-            "macro_buckets": [
-              "policy",
-              "inflation"
-            ],
-            "themes": [
-              "inflation"
-            ],
-            "scores": {
-              "inflation": -1,
-              "growth": 0,
-              "policy": 0,
-              "liquidity": 0,
-              "risk": 0
+              "risk": 1
             }
           }
         ]
       },
       {
-        "name": "fx",
+        "name": "labor",
         "label": "neutral news sentiment",
         "score": 0,
         "documents": [
           {
-            "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-10",
-            "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus",
+            "doc_id": "www.investing.com-2027-01-01T01-54-31+00-00-6",
+            "title": "Jobs data could provide early 2027 jolt for US stocks",
             "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/european-shares-set-for-best-month-since-april-fed-minutes-eyed-5107137",
+            "url": "https://www.investing.com/news/economy-news/jobs-data-could-provide-early-2027-jolt-for-us-stocks-5108602",
             "confidence": "low",
             "sentiment_label": "positive",
-            "sentiment_confidence": 0.4979395866394043,
+            "sentiment_confidence": 0.5524402260780334,
             "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          },
-          {
-            "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-6",
-            "title": "Dollar holds gains after Fed meeting minutes",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
-            "confidence": "low",
-            "sentiment_label": "positive",
-            "sentiment_confidence": 0.5935670733451843,
-            "summary_label": "positive-financial-sentiment",
-            "macro_score": 6,
-            "macro_buckets": [
-              "policy",
-              "fx"
-            ],
-            "themes": [
-              "policy"
-            ],
-            "scores": {
-              "inflation": 0,
-              "growth": 0,
-              "policy": 1,
-              "liquidity": 0,
-              "risk": 0
-            }
-          }
-        ]
-      },
-      {
-        "name": "rates",
-        "label": "neutral news sentiment",
-        "score": 0,
-        "documents": [
-          {
-            "doc_id": "www.investing.com-2026-12-31T01-42-28+00-00-8",
-            "title": "Markets in 2026: Bombs, bonds and bots",
-            "source": "www.investing.com",
-            "url": "https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
-            "confidence": "high",
-            "sentiment_label": "neutral",
-            "sentiment_confidence": 0.9266257882118225,
-            "summary_label": "neutral-financial-sentiment",
             "macro_score": 4,
             "macro_buckets": [
-              "rates"
+              "labor"
             ],
             "themes": [
               "uncategorized"

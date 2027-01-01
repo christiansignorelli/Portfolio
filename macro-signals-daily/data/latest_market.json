@@ -1,53 +1,53 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "snapshots": [
     {
       "symbol": "SPY",
       "label": "US equities",
-      "as_of": "2026-12-29",
-      "close": 736.27001953125,
-      "return_1d": -0.31,
-      "return_5d": 0.65
+      "as_of": "2026-12-30",
+      "close": 729.6099853515625,
+      "return_1d": -0.9,
+      "return_5d": 0.12
     },
     {
       "symbol": "TLT",
       "label": "Long-duration Treasuries",
-      "as_of": "2026-12-29",
-      "close": 79.44999694824219,
-      "return_1d": -0.28,
-      "return_5d": -0.66
+      "as_of": "2026-12-30",
+      "close": 79.16999816894531,
+      "return_1d": -0.35,
+      "return_5d": -0.89
     },
     {
       "symbol": "GLD",
       "label": "Gold",
-      "as_of": "2026-12-29",
-      "close": 324.239990234375,
-      "return_1d": -1.45,
-      "return_5d": -2.13
+      "as_of": "2026-12-30",
+      "close": 322.2300109863281,
+      "return_1d": -0.62,
+      "return_5d": -2.26
     },
     {
       "symbol": "USO",
       "label": "Oil proxy",
-      "as_of": "2026-12-29",
-      "close": 133.1300048828125,
-      "return_1d": -1.75,
-      "return_5d": -3.49
+      "as_of": "2026-12-30",
+      "close": 130.30999755859375,
+      "return_1d": -2.12,
+      "return_5d": -8.61
     },
     {
       "symbol": "UUP",
       "label": "US dollar proxy",
-      "as_of": "2026-12-29",
-      "close": 29.920000076293945,
-      "return_1d": 0.47,
-      "return_5d": 0.77
+      "as_of": "2026-12-30",
+      "close": 29.959999084472656,
+      "return_1d": 0.13,
+      "return_5d": 0.94
     },
     {
       "symbol": "HYG",
       "label": "High yield credit",
-      "as_of": "2026-12-29",
-      "close": 76.27999877929688,
-      "return_1d": -0.01,
-      "return_5d": 0.16
+      "as_of": "2026-12-30",
+      "close": 76.08000183105469,
+      "return_1d": -0.26,
+      "return_5d": -0.05
     }
   ]
 }
